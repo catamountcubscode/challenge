@@ -1,0 +1,1434 @@
+school_year,school_id,school_name,county,elementary_k_5_students,middle_6_8_students,high_9_12_students,total_k_12_students
+2014-15,PS002,Addison Central School,Addison,66,13,0,79
+2015-16,PS002,Addison Central School,Addison,62,9,0,71
+2016-17,PS002,Addison Central School,Addison,45,17,0,62
+2017-18,PS002,Addison Central School,Addison,52,12,0,64
+2018-19,PS002,Addison Central School,Addison,58,8,0,66
+2019-20,PS002,Addison Central School,Addison,51,10,0,61
+2014-15,PS007,Albany Community School,Orleans,53,29,0,82
+2015-16,PS007,Albany Community School,Orleans,58,26,0,84
+2016-17,PS007,Albany Community School,Orleans,53,16,0,69
+2017-18,PS007,Albany Community School,Orleans,56,19,0,75
+2018-19,PS007,Albany Community School,Orleans,59,22,0,81
+2019-20,PS007,Albany Community School,Orleans,61,28,0,89
+2020-21,PS007,Albany Community School,Orleans,52,28,0,80
+2021-22,PS007,Albany Community School,Orleans,55,35,0,90
+2022-23,PS007,Albany Community School,Orleans,52,33,0,85
+2023-24,PS007,Albany Community School,Orleans,49,37,0,86
+2024-25,PS007,Albany Community School,Orleans,51,37,0,88
+2014-15,PS008,Albert Bridge School (West Windsor),Windsor,61,16,0,77
+2015-16,PS008,Albert Bridge School (West Windsor),Windsor,61,10,0,71
+2016-17,PS008,Albert Bridge School (West Windsor),Windsor,58,6,0,64
+2017-18,PS008,Albert Bridge School (West Windsor),Windsor,55,8,0,63
+2018-19,PS008,Albert Bridge School (West Windsor),Windsor,52,10,0,62
+2019-20,PS008,Albert Bridge School (West Windsor),Windsor,46,14,0,60
+2020-21,PS008,Albert Bridge School (West Windsor),Windsor,37,8,0,45
+2021-22,PS008,Albert Bridge School (West Windsor),Windsor,45,3,0,48
+2022-23,PS008,Albert Bridge School (West Windsor),Windsor,52,4,0,56
+2023-24,PS008,Albert Bridge School (West Windsor),Windsor,51,9,0,60
+2024-25,PS008,Albert Bridge School (West Windsor),Windsor,56,4,0,60
+2014-15,PS011,Arlington Memorial,Bennington,0,94,120,214
+2015-16,PS011,Arlington Memorial,Bennington,0,95,118,213
+2016-17,PS011,Arlington Memorial,Bennington,0,77,127,204
+2017-18,PS011,Arlington Memorial,Bennington,0,78,124,202
+2018-19,PS011,Arlington Memorial,Bennington,0,80,121,201
+2019-20,PS011,Arlington Memorial,Bennington,0,89,114,203
+2020-21,PS011,Arlington Memorial,Bennington,0,100,119,219
+2021-22,PS011,Arlington Memorial,Bennington,0,88,111,199
+2022-23,PS011,Arlington Memorial,Bennington,0,82,121,203
+2023-24,PS011,Arlington Memorial,Bennington,0,80,131,211
+2024-25,PS011,Arlington Memorial,Bennington,0,86,114,200
+2014-15,PS015,Bakersfield School,Franklin,84,50,0,134
+2015-16,PS015,Bakersfield School,Franklin,82,48,0,130
+2016-17,PS015,Bakersfield School,Franklin,77,45,0,122
+2017-18,PS015,Bakersfield School,Franklin,79,43,0,122
+2018-19,PS015,Bakersfield School,Franklin,81,41,0,122
+2019-20,PS015,Bakersfield School,Franklin,87,35,0,122
+2020-21,PS015,Bakersfield School,Franklin,86,39,0,125
+2021-22,PS015,Bakersfield School,Franklin,77,45,0,122
+2022-23,PS015,Bakersfield School,Franklin,82,43,0,125
+2023-24,PS015,Bakersfield School,Franklin,81,47,0,128
+2024-25,PS015,Bakersfield School,Franklin,81,45,0,126
+2014-15,PS017,Barnard Academy,Windsor,48,11,0,59
+2015-16,PS017,Barnard Academy,Windsor,52,8,0,60
+2016-17,PS017,Barnard Academy,Windsor,44,8,0,52
+2017-18,PS017,Barnard Academy,Windsor,49,7,0,56
+2018-19,PS017,Barnard Academy,Windsor,54,6,0,60
+2019-20,PS017,Barnard Academy,Windsor,55,12,0,67
+2020-21,PS017,Barnard Academy,Windsor,53,12,0,65
+2021-22,PS017,Barnard Academy,Windsor,48,9,0,57
+2022-23,PS017,Barnard Academy,Windsor,48,5,0,53
+2023-24,PS017,Barnard Academy,Windsor,50,10,0,60
+2024-25,PS017,Barnard Academy,Windsor,50,5,0,55
+2014-15,PS018,Barnet Elementary School,Caledonia,124,68,0,192
+2015-16,PS018,Barnet Elementary School,Caledonia,119,65,0,184
+2016-17,PS018,Barnet Elementary School,Caledonia,117,58,0,175
+2017-18,PS018,Barnet Elementary School,Caledonia,116,58,0,174
+2018-19,PS018,Barnet Elementary School,Caledonia,115,59,0,174
+2019-20,PS018,Barnet Elementary School,Caledonia,87,74,0,161
+2020-21,PS018,Barnet Elementary School,Caledonia,92,68,0,160
+2021-22,PS018,Barnet Elementary School,Caledonia,79,72,0,151
+2022-23,PS018,Barnet Elementary School,Caledonia,75,55,0,130
+2023-24,PS018,Barnet Elementary School,Caledonia,71,52,0,123
+2024-25,PS018,Barnet Elementary School,Caledonia,61,53,2,116
+2014-15,PS022,Barton Graded School,Orleans,99,61,0,160
+2015-16,PS022,Barton Graded School,Orleans,92,50,0,142
+2016-17,PS022,Barton Graded School,Orleans,88,48,0,136
+2017-18,PS022,Barton Graded School,Orleans,100,52,0,152
+2018-19,PS022,Barton Graded School,Orleans,111,55,0,166
+2019-20,PS022,Barton Graded School,Orleans,103,57,0,160
+2020-21,PS022,Barton Graded School,Orleans,102,44,0,146
+2021-22,PS022,Barton Graded School,Orleans,103,67,0,170
+2022-23,PS022,Barton Graded School,Orleans,92,49,0,141
+2023-24,PS022,Barton Graded School,Orleans,81,54,0,135
+2024-25,PS022,Barton Graded School,Orleans,70,52,0,122
+2014-15,PS023,Beeman Elementary School,Addison,85,5,0,90
+2015-16,PS023,Beeman Elementary School,Addison,89,16,0,105
+2016-17,PS023,Beeman Elementary School,Addison,77,19,0,96
+2017-18,PS023,Beeman Elementary School,Addison,70,16,0,86
+2018-19,PS023,Beeman Elementary School,Addison,63,14,0,77
+2019-20,PS023,Beeman Elementary School,Addison,66,13,0,79
+2020-21,PS023,Beeman Elementary School,Addison,64,10,0,74
+2021-22,PS023,Beeman Elementary School,Addison,63,13,0,76
+2022-23,PS023,Beeman Elementary School,Addison,73,13,0,86
+2023-24,PS023,Beeman Elementary School,Addison,68,13,0,81
+2024-25,PS023,Beeman Elementary School,Addison,70,10,0,80
+2014-15,PS031,Benson Village School,Rutland,47,35,0,82
+2015-16,PS031,Benson Village School,Rutland,48,33,0,81
+2016-17,PS031,Benson Village School,Rutland,42,28,0,70
+2017-18,PS031,Benson Village School,Rutland,38,25,0,63
+2018-19,PS031,Benson Village School,Rutland,33,22,0,55
+2019-20,PS031,Benson Village School,Rutland,35,18,0,53
+2020-21,PS031,Benson Village School,Rutland,37,11,0,48
+2021-22,PS031,Benson Village School,Rutland,46,5,0,51
+2022-23,PS031,Benson Village School,Rutland,54,6,0,60
+2023-24,PS031,Benson Village School,Rutland,67,6,0,73
+2024-25,PS031,Benson Village School,Rutland,70,12,0,82
+2014-15,PS034,Bethel Elementary School,Windsor,134,13,0,147
+2015-16,PS034,Bethel Elementary School,Windsor,128,18,0,146
+2016-17,PS034,Bethel Elementary School,Windsor,122,13,0,135
+2017-18,PS034,Bethel Elementary School,Windsor,128,6,0,134
+2018-19,PS034,Bethel Elementary School,Windsor,133,0,0,133
+2019-20,PS034,Bethel Elementary School,Windsor,130,0,0,130
+2020-21,PS034,Bethel Elementary School,Windsor,106,0,0,106
+2021-22,PS034,Bethel Elementary School,Windsor,98,0,0,98
+2022-23,PS034,Bethel Elementary School,Windsor,112,0,0,112
+2023-24,PS034,Bethel Elementary School,Windsor,101,0,0,101
+2024-25,PS034,Bethel Elementary School,Windsor,99,0,0,99
+2014-15,PS035,Black River US #39,Windsor,0,60,112,172
+2015-16,PS035,Black River US #39,Windsor,0,47,122,169
+2016-17,PS035,Black River US #39,Windsor,0,43,107,150
+2017-18,PS035,Black River US #39,Windsor,0,57,132,189
+2018-19,PS035,Black River US #39,Windsor,0,71,157,228
+2019-20,PS035,Black River US #39,Windsor,0,30,75,105
+2014-15,PS038,Braintree School,Orange,67,7,0,74
+2015-16,PS038,Braintree School,Orange,69,9,0,78
+2016-17,PS038,Braintree School,Orange,66,12,0,78
+2017-18,PS038,Braintree School,Orange,72,12,0,84
+2018-19,PS038,Braintree School,Orange,78,12,0,90
+2019-20,PS038,Braintree School,Orange,76,19,0,95
+2020-21,PS038,Braintree School,Orange,68,16,0,84
+2021-22,PS038,Braintree School,Orange,76,13,0,89
+2022-23,PS038,Braintree School,Orange,75,16,0,91
+2023-24,PS038,Braintree School,Orange,68,19,0,87
+2024-25,PS038,Braintree School,Orange,69,8,0,77
+2014-15,PS041,Brewster Pierce School,Chittenden,115,0,0,115
+2015-16,PS041,Brewster Pierce School,Chittenden,111,0,0,111
+2016-17,PS041,Brewster Pierce School,Chittenden,105,0,0,105
+2017-18,PS041,Brewster Pierce School,Chittenden,106,0,0,106
+2018-19,PS041,Brewster Pierce School,Chittenden,107,0,0,107
+2019-20,PS041,Brewster Pierce School,Chittenden,104,0,0,104
+2020-21,PS041,Brewster Pierce School,Chittenden,84,0,0,84
+2021-22,PS041,Brewster Pierce School,Chittenden,110,0,0,110
+2022-23,PS041,Brewster Pierce School,Chittenden,92,0,0,92
+2023-24,PS041,Brewster Pierce School,Chittenden,83,0,0,83
+2024-25,PS041,Brewster Pierce School,Chittenden,80,0,0,80
+2014-15,PS043,Bridport Central School,Addison,65,9,0,74
+2015-16,PS043,Bridport Central School,Addison,50,9,0,59
+2016-17,PS043,Bridport Central School,Addison,51,8,0,59
+2017-18,PS043,Bridport Central School,Addison,48,10,0,58
+2018-19,PS043,Bridport Central School,Addison,46,11,0,57
+2019-20,PS043,Bridport Central School,Addison,49,8,0,57
+2020-21,PS043,Bridport Central School,Addison,46,7,0,53
+2021-22,PS043,Bridport Central School,Addison,47,0,0,47
+2022-23,PS043,Bridport Central School,Addison,48,0,0,48
+2023-24,PS043,Bridport Central School,Addison,52,0,0,52
+2024-25,PS043,Bridport Central School,Addison,47,0,0,47
+2014-15,PS044,Brighton Elementary School,Essex,49,29,0,78
+2015-16,PS044,Brighton Elementary School,Essex,59,22,0,81
+2016-17,PS044,Brighton Elementary School,Essex,73,15,0,88
+2017-18,PS044,Brighton Elementary School,Essex,74,14,0,88
+2018-19,PS044,Brighton Elementary School,Essex,74,13,0,87
+2019-20,PS044,Brighton Elementary School,Essex,70,24,0,94
+2020-21,PS044,Brighton Elementary School,Essex,65,29,0,94
+2021-22,PS044,Brighton Elementary School,Essex,61,36,0,97
+2022-23,PS044,Brighton Elementary School,Essex,76,44,0,120
+2023-24,PS044,Brighton Elementary School,Essex,74,34,0,108
+2024-25,PS044,Brighton Elementary School,Essex,69,38,0,107
+2014-15,PS047,Brookfield School,Orange,46,12,0,58
+2015-16,PS047,Brookfield School,Orange,45,7,0,52
+2016-17,PS047,Brookfield School,Orange,65,4,0,69
+2017-18,PS047,Brookfield School,Orange,63,5,0,68
+2018-19,PS047,Brookfield School,Orange,61,6,0,67
+2019-20,PS047,Brookfield School,Orange,71,6,0,77
+2020-21,PS047,Brookfield School,Orange,62,8,0,70
+2021-22,PS047,Brookfield School,Orange,65,11,0,76
+2022-23,PS047,Brookfield School,Orange,56,14,0,70
+2023-24,PS047,Brookfield School,Orange,59,13,0,72
+2024-25,PS047,Brookfield School,Orange,61,12,0,73
+2014-15,PS049,Brownington Central School,Orleans,67,34,0,101
+2015-16,PS049,Brownington Central School,Orleans,75,28,0,103
+2016-17,PS049,Brownington Central School,Orleans,81,33,0,114
+2017-18,PS049,Brownington Central School,Orleans,74,36,0,110
+2018-19,PS049,Brownington Central School,Orleans,67,38,0,105
+2019-20,PS049,Brownington Central School,Orleans,72,37,0,109
+2020-21,PS049,Brownington Central School,Orleans,65,39,0,104
+2021-22,PS049,Brownington Central School,Orleans,62,36,0,98
+2022-23,PS049,Brownington Central School,Orleans,63,34,0,97
+2023-24,PS049,Brownington Central School,Orleans,63,49,0,112
+2024-25,PS049,Brownington Central School,Orleans,63,37,0,100
+2014-15,PS055,Cabot School,Washington,77,36,56,169
+2015-16,PS055,Cabot School,Washington,72,32,57,161
+2016-17,PS055,Cabot School,Washington,67,40,53,160
+2017-18,PS055,Cabot School,Washington,70,38,42,150
+2018-19,PS055,Cabot School,Washington,74,36,32,142
+2019-20,PS055,Cabot School,Washington,66,35,39,140
+2020-21,PS055,Cabot School,Washington,68,37,43,148
+2021-22,PS055,Cabot School,Washington,72,34,34,140
+2022-23,PS055,Cabot School,Washington,72,38,37,147
+2023-24,PS055,Cabot School,Washington,64,33,39,136
+2024-25,PS055,Cabot School,Washington,56,37,37,130
+2014-15,PS056,Calais Elementary School,Washington,92,25,0,117
+2015-16,PS056,Calais Elementary School,Washington,95,17,0,112
+2016-17,PS056,Calais Elementary School,Washington,97,16,0,113
+2017-18,PS056,Calais Elementary School,Washington,89,17,0,106
+2018-19,PS056,Calais Elementary School,Washington,81,18,0,99
+2019-20,PS056,Calais Elementary School,Washington,77,18,0,95
+2020-21,PS056,Calais Elementary School,Washington,67,20,0,87
+2021-22,PS056,Calais Elementary School,Washington,64,21,0,85
+2022-23,PS056,Calais Elementary School,Washington,60,17,0,77
+2023-24,PS056,Calais Elementary School,Washington,67,9,0,76
+2024-25,PS056,Calais Elementary School,Washington,70,7,0,77
+2014-15,PS059,Canaan Schools,Essex,57,41,77,175
+2015-16,PS059,Canaan Schools,Essex,61,40,82,183
+2016-17,PS059,Canaan Schools,Essex,59,39,77,175
+2017-18,PS059,Canaan Schools,Essex,60,37,80,177
+2018-19,PS059,Canaan Schools,Essex,60,35,83,178
+2019-20,PS059,Canaan Schools,Essex,56,28,84,168
+2020-21,PS059,Canaan Schools,Essex,54,27,102,183
+2021-22,PS059,Canaan Schools,Essex,58,35,73,166
+2022-23,PS059,Canaan Schools,Essex,69,34,42,145
+2023-24,PS059,Canaan Schools,Essex,71,38,40,149
+2024-25,PS059,Canaan Schools,Essex,71,27,60,158
+2014-15,PS063,Cavendish Town Elementary School,Windsor,83,16,0,99
+2015-16,PS063,Cavendish Town Elementary School,Windsor,81,18,0,99
+2016-17,PS063,Cavendish Town Elementary School,Windsor,82,18,0,100
+2017-18,PS063,Cavendish Town Elementary School,Windsor,115,15,0,130
+2018-19,PS063,Cavendish Town Elementary School,Windsor,148,12,0,160
+2019-20,PS063,Cavendish Town Elementary School,Windsor,75,11,0,86
+2020-21,PS063,Cavendish Town Elementary School,Windsor,61,11,0,72
+2021-22,PS063,Cavendish Town Elementary School,Windsor,71,10,0,81
+2022-23,PS063,Cavendish Town Elementary School,Windsor,58,21,0,79
+2023-24,PS063,Cavendish Town Elementary School,Windsor,58,17,0,75
+2024-25,PS063,Cavendish Town Elementary School,Windsor,51,7,0,58
+2014-15,PS067,Charleston Elementary School,Orleans,75,32,0,107
+2015-16,PS067,Charleston Elementary School,Orleans,60,35,0,95
+2016-17,PS067,Charleston Elementary School,Orleans,63,32,0,95
+2017-18,PS067,Charleston Elementary School,Orleans,60,29,0,89
+2018-19,PS067,Charleston Elementary School,Orleans,58,26,0,84
+2019-20,PS067,Charleston Elementary School,Orleans,66,29,0,95
+2020-21,PS067,Charleston Elementary School,Orleans,81,36,0,117
+2021-22,PS067,Charleston Elementary School,Orleans,79,32,0,111
+2022-23,PS067,Charleston Elementary School,Orleans,63,32,0,95
+2023-24,PS067,Charleston Elementary School,Orleans,70,31,0,101
+2024-25,PS067,Charleston Elementary School,Orleans,64,38,0,102
+2014-15,PS069,First Branch Middle School,Orange,73,43,61,177
+2015-16,PS069,First Branch Middle School,Orange,76,34,64,174
+2016-17,PS069,First Branch Middle School,Orange,84,36,55,175
+2017-18,PS069,First Branch Middle School,Orange,84,34,28,146
+2018-19,PS069,First Branch Middle School,Orange,85,31,0,116
+2019-20,PS069,First Branch Middle School,Orange,75,34,0,109
+2020-21,PS069,First Branch Middle School,Orange,62,32,0,94
+2021-22,PS069,First Branch Middle School,Orange,72,39,0,111
+2022-23,PS069,First Branch Middle School,Orange,25,69,0,94
+2023-24,PS069,First Branch Middle School,Orange,16,74,0,90
+2024-25,PS069,First Branch Middle School,Orange,20,70,0,90
+2014-15,PS071,Clarendon Elementary School,Rutland,126,29,0,155
+2015-16,PS071,Clarendon Elementary School,Rutland,128,26,0,154
+2016-17,PS071,Clarendon Elementary School,Rutland,121,26,0,147
+2017-18,PS071,Clarendon Elementary School,Rutland,122,24,0,146
+2018-19,PS071,Clarendon Elementary School,Rutland,124,21,0,145
+2019-20,PS071,Clarendon Elementary School,Rutland,124,26,0,150
+2020-21,PS071,Clarendon Elementary School,Rutland,123,15,0,138
+2021-22,PS071,Clarendon Elementary School,Rutland,116,26,0,142
+2022-23,PS071,Clarendon Elementary School,Rutland,121,22,0,143
+2023-24,PS071,Clarendon Elementary School,Rutland,103,23,0,126
+2024-25,PS071,Clarendon Elementary School,Rutland,106,20,0,126
+2014-15,PS074,Concord Graded/Middle School,Essex,85,47,60,192
+2015-16,PS074,Concord Graded/Middle School,Essex,84,45,0,129
+2016-17,PS074,Concord Graded/Middle School,Essex,79,43,0,122
+2017-18,PS074,Concord Graded/Middle School,Essex,72,44,0,116
+2018-19,PS074,Concord Graded/Middle School,Essex,65,44,0,109
+2019-20,PS074,Concord Graded/Middle School,Essex,54,41,0,95
+2020-21,PS074,Concord Graded/Middle School,Essex,54,30,0,84
+2021-22,PS074,Concord Graded/Middle School,Essex,59,75,0,134
+2022-23,PS074,Concord Graded/Middle School,Essex,63,71,0,134
+2023-24,PS074,Concord Graded/Middle School,Essex,59,66,0,125
+2024-25,PS074,Concord Graded/Middle School,Essex,69,64,0,133
+2014-15,PS076,Bingham Memorial School,Addison,64,13,0,77
+2015-16,PS076,Bingham Memorial School,Addison,65,12,0,77
+2016-17,PS076,Bingham Memorial School,Addison,72,7,0,79
+2017-18,PS076,Bingham Memorial School,Addison,68,11,0,79
+2018-19,PS076,Bingham Memorial School,Addison,63,15,0,78
+2019-20,PS076,Bingham Memorial School,Addison,68,13,0,81
+2020-21,PS076,Bingham Memorial School,Addison,73,12,0,85
+2021-22,PS076,Bingham Memorial School,Addison,78,0,0,78
+2022-23,PS076,Bingham Memorial School,Addison,92,0,0,92
+2023-24,PS076,Bingham Memorial School,Addison,87,0,0,87
+2024-25,PS076,Bingham Memorial School,Addison,91,0,0,91
+2014-15,PS077,Coventry Village School,Orleans,72,30,0,102
+2015-16,PS077,Coventry Village School,Orleans,78,37,0,115
+2016-17,PS077,Coventry Village School,Orleans,81,33,0,114
+2017-18,PS077,Coventry Village School,Orleans,84,40,0,124
+2018-19,PS077,Coventry Village School,Orleans,87,47,0,134
+2019-20,PS077,Coventry Village School,Orleans,80,46,0,126
+2020-21,PS077,Coventry Village School,Orleans,72,40,0,112
+2021-22,PS077,Coventry Village School,Orleans,78,32,0,110
+2022-23,PS077,Coventry Village School,Orleans,75,35,0,110
+2023-24,PS077,Coventry Village School,Orleans,72,46,0,118
+2024-25,PS077,Coventry Village School,Orleans,57,51,0,108
+2014-15,PS078,Craftsbury Schools,Orleans,51,39,78,168
+2015-16,PS078,Craftsbury Schools,Orleans,56,41,79,176
+2016-17,PS078,Craftsbury Schools,Orleans,66,57,73,196
+2017-18,PS078,Craftsbury Schools,Orleans,64,52,70,186
+2018-19,PS078,Craftsbury Schools,Orleans,63,46,67,176
+2019-20,PS078,Craftsbury Schools,Orleans,75,44,72,191
+2020-21,PS078,Craftsbury Schools,Orleans,72,38,74,184
+2021-22,PS078,Craftsbury Schools,Orleans,86,40,72,198
+2022-23,PS078,Craftsbury Schools,Orleans,85,38,60,183
+2023-24,PS078,Craftsbury Schools,Orleans,86,48,48,182
+2024-25,PS078,Craftsbury Schools,Orleans,84,56,49,189
+2014-15,PS079,Currier Memorial Union School,Rutland,82,10,0,92
+2015-16,PS079,Currier Memorial Union School,Rutland,75,11,0,86
+2016-17,PS079,Currier Memorial Union School,Rutland,75,9,0,84
+2017-18,PS079,Currier Memorial Union School,Rutland,68,10,0,78
+2018-19,PS079,Currier Memorial Union School,Rutland,62,11,0,73
+2019-20,PS079,Currier Memorial Union School,Rutland,69,0,0,69
+2020-21,PS079,Currier Memorial Union School,Rutland,66,0,0,66
+2021-22,PS079,Currier Memorial Union School,Rutland,69,0,0,69
+2022-23,PS079,Currier Memorial Union School,Rutland,65,0,0,65
+2023-24,PS079,Currier Memorial Union School,Rutland,50,0,0,50
+2024-25,PS079,Currier Memorial Union School,Rutland,55,0,0,55
+2014-15,PS085,Dorset Elementary School,Bennington,121,78,0,199
+2015-16,PS085,Dorset Elementary School,Bennington,116,75,0,191
+2016-17,PS085,Dorset Elementary School,Bennington,100,80,0,180
+2017-18,PS085,Dorset Elementary School,Bennington,86,79,0,165
+2018-19,PS085,Dorset Elementary School,Bennington,72,78,0,150
+2019-20,PS085,Dorset Elementary School,Bennington,87,79,0,166
+2020-21,PS085,Dorset Elementary School,Bennington,80,64,0,144
+2021-22,PS085,Dorset Elementary School,Bennington,94,57,0,151
+2022-23,PS085,Dorset Elementary School,Bennington,98,64,0,162
+2023-24,PS085,Dorset Elementary School,Bennington,103,69,0,172
+2024-25,PS085,Dorset Elementary School,Bennington,110,60,0,170
+2014-15,PS086,Dover Elementary School,Windham,75,15,0,90
+2015-16,PS086,Dover Elementary School,Windham,77,9,0,86
+2016-17,PS086,Dover Elementary School,Windham,67,11,0,78
+2017-18,PS086,Dover Elementary School,Windham,68,14,0,82
+2018-19,PS086,Dover Elementary School,Windham,68,18,0,86
+2019-20,PS086,Dover Elementary School,Windham,64,14,0,78
+2020-21,PS086,Dover Elementary School,Windham,81,13,0,94
+2021-22,PS086,Dover Elementary School,Windham,59,10,0,69
+2022-23,PS086,Dover Elementary School,Windham,65,7,0,72
+2023-24,PS086,Dover Elementary School,Windham,62,7,0,69
+2024-25,PS086,Dover Elementary School,Windham,54,4,0,58
+2014-15,PS087,Dummerston Schools,Windham,105,50,0,155
+2015-16,PS087,Dummerston Schools,Windham,107,46,0,153
+2016-17,PS087,Dummerston Schools,Windham,101,48,0,149
+2017-18,PS087,Dummerston Schools,Windham,98,50,0,148
+2018-19,PS087,Dummerston Schools,Windham,94,52,0,146
+2019-20,PS087,Dummerston Schools,Windham,91,59,0,150
+2020-21,PS087,Dummerston Schools,Windham,87,59,0,146
+2021-22,PS087,Dummerston Schools,Windham,90,49,0,139
+2022-23,PS087,Dummerston Schools,Windham,100,37,0,137
+2023-24,PS087,Dummerston Schools,Windham,100,37,0,137
+2024-25,PS087,Dummerston Schools,Windham,104,40,0,144
+2014-15,PS093,Eden Central School,Lamoille,93,12,0,105
+2015-16,PS093,Eden Central School,Lamoille,101,11,0,112
+2016-17,PS093,Eden Central School,Lamoille,94,16,0,110
+2017-18,PS093,Eden Central School,Lamoille,98,19,0,117
+2018-19,PS093,Eden Central School,Lamoille,103,22,0,125
+2019-20,PS093,Eden Central School,Lamoille,103,19,0,122
+2020-21,PS093,Eden Central School,Lamoille,87,15,0,102
+2021-22,PS093,Eden Central School,Lamoille,88,13,0,101
+2022-23,PS093,Eden Central School,Lamoille,91,10,0,101
+2023-24,PS093,Eden Central School,Lamoille,90,20,0,110
+2024-25,PS093,Eden Central School,Lamoille,81,15,0,96
+2014-15,PS106,Samuel Morey Elementary School,Orange,133,18,0,151
+2015-16,PS106,Samuel Morey Elementary School,Orange,134,32,0,166
+2016-17,PS106,Samuel Morey Elementary School,Orange,132,29,0,161
+2017-18,PS106,Samuel Morey Elementary School,Orange,128,28,0,156
+2018-19,PS106,Samuel Morey Elementary School,Orange,124,27,0,151
+2019-20,PS106,Samuel Morey Elementary School,Orange,116,35,0,151
+2020-21,PS106,Samuel Morey Elementary School,Orange,99,34,0,133
+2021-22,PS106,Samuel Morey Elementary School,Orange,92,0,0,92
+2022-23,PS106,Samuel Morey Elementary School,Orange,90,1,0,91
+2023-24,PS106,Samuel Morey Elementary School,Orange,87,0,0,87
+2024-25,PS106,Samuel Morey Elementary School,Orange,82,0,0,82
+2014-15,PS107,Fayston Elementary School,Washington,73,17,0,90
+2015-16,PS107,Fayston Elementary School,Washington,76,18,0,94
+2016-17,PS107,Fayston Elementary School,Washington,74,12,0,86
+2017-18,PS107,Fayston Elementary School,Washington,70,15,0,85
+2018-19,PS107,Fayston Elementary School,Washington,65,18,0,83
+2019-20,PS107,Fayston Elementary School,Washington,54,6,0,60
+2020-21,PS107,Fayston Elementary School,Washington,46,6,0,52
+2021-22,PS107,Fayston Elementary School,Washington,60,11,0,71
+2022-23,PS107,Fayston Elementary School,Washington,75,11,0,86
+2023-24,PS107,Fayston Elementary School,Washington,77,11,0,88
+2024-25,PS107,Fayston Elementary School,Washington,86,12,0,98
+2014-15,PS108,Ferrisburgh Central School,Addison,150,29,0,179
+2015-16,PS108,Ferrisburgh Central School,Addison,141,32,0,173
+2016-17,PS108,Ferrisburgh Central School,Addison,125,26,0,151
+2017-18,PS108,Ferrisburgh Central School,Addison,110,26,0,136
+2018-19,PS108,Ferrisburgh Central School,Addison,96,27,0,123
+2019-20,PS108,Ferrisburgh Central School,Addison,103,17,0,120
+2020-21,PS108,Ferrisburgh Central School,Addison,98,14,0,112
+2021-22,PS108,Ferrisburgh Central School,Addison,131,15,0,146
+2022-23,PS108,Ferrisburgh Central School,Addison,139,21,0,160
+2023-24,PS108,Ferrisburgh Central School,Addison,123,21,0,144
+2024-25,PS108,Ferrisburgh Central School,Addison,136,0,0,136
+2014-15,PS109,Fisher School,Bennington,190,0,0,190
+2015-16,PS109,Fisher School,Bennington,163,0,0,163
+2016-17,PS109,Fisher School,Bennington,168,0,0,168
+2017-18,PS109,Fisher School,Bennington,163,0,0,163
+2018-19,PS109,Fisher School,Bennington,158,0,0,158
+2019-20,PS109,Fisher School,Bennington,164,0,0,164
+2020-21,PS109,Fisher School,Bennington,164,0,0,164
+2021-22,PS109,Fisher School,Bennington,176,0,0,176
+2022-23,PS109,Fisher School,Bennington,179,0,0,179
+2023-24,PS109,Fisher School,Bennington,164,0,0,164
+2024-25,PS109,Fisher School,Bennington,155,0,0,155
+2014-15,PS110,Fletcher Elementary School,Franklin,100,18,0,118
+2015-16,PS110,Fletcher Elementary School,Franklin,103,16,0,119
+2016-17,PS110,Fletcher Elementary School,Franklin,87,19,0,106
+2017-18,PS110,Fletcher Elementary School,Franklin,82,19,0,101
+2018-19,PS110,Fletcher Elementary School,Franklin,78,19,0,97
+2019-20,PS110,Fletcher Elementary School,Franklin,84,8,0,92
+2020-21,PS110,Fletcher Elementary School,Franklin,82,8,0,90
+2021-22,PS110,Fletcher Elementary School,Franklin,86,15,0,101
+2022-23,PS110,Fletcher Elementary School,Franklin,89,11,0,100
+2023-24,PS110,Fletcher Elementary School,Franklin,81,22,0,103
+2024-25,PS110,Fletcher Elementary School,Franklin,78,17,0,95
+2014-15,PS112,Folsom Education & Community Center,Grand Isle,81,38,0,119
+2015-16,PS112,Folsom Education & Community Center,Grand Isle,92,40,0,132
+2016-17,PS112,Folsom Education & Community Center,Grand Isle,94,41,0,135
+2017-18,PS112,Folsom Education & Community Center,Grand Isle,94,38,0,132
+2018-19,PS112,Folsom Education & Community Center,Grand Isle,95,36,0,131
+2019-20,PS112,Folsom Education & Community Center,Grand Isle,96,36,0,132
+2020-21,PS112,Folsom Education & Community Center,Grand Isle,85,52,0,137
+2021-22,PS112,Folsom Education & Community Center,Grand Isle,93,51,0,144
+2022-23,PS112,Folsom Education & Community Center,Grand Isle,87,54,0,141
+2023-24,PS112,Folsom Education & Community Center,Grand Isle,87,47,0,134
+2024-25,PS112,Folsom Education & Community Center,Grand Isle,97,45,0,142
+2014-15,PS115,Franklin Central School,Franklin,104,20,0,124
+2015-16,PS115,Franklin Central School,Franklin,100,19,0,119
+2016-17,PS115,Franklin Central School,Franklin,96,22,0,118
+2017-18,PS115,Franklin Central School,Franklin,98,20,0,118
+2018-19,PS115,Franklin Central School,Franklin,99,19,0,118
+2019-20,PS115,Franklin Central School,Franklin,82,19,0,101
+2020-21,PS115,Franklin Central School,Franklin,98,18,0,116
+2021-22,PS115,Franklin Central School,Franklin,100,22,0,122
+2022-23,PS115,Franklin Central School,Franklin,104,13,0,117
+2023-24,PS115,Franklin Central School,Franklin,107,14,0,121
+2024-25,PS115,Franklin Central School,Franklin,103,16,0,119
+2014-15,PS118,Glover Community School,Orleans,79,44,0,123
+2015-16,PS118,Glover Community School,Orleans,76,36,0,112
+2016-17,PS118,Glover Community School,Orleans,75,41,0,116
+2017-18,PS118,Glover Community School,Orleans,70,42,0,112
+2018-19,PS118,Glover Community School,Orleans,65,43,0,108
+2019-20,PS118,Glover Community School,Orleans,60,37,0,97
+2020-21,PS118,Glover Community School,Orleans,63,39,0,102
+2021-22,PS118,Glover Community School,Orleans,62,43,0,105
+2022-23,PS118,Glover Community School,Orleans,57,43,0,100
+2023-24,PS118,Glover Community School,Orleans,46,45,0,91
+2024-25,PS118,Glover Community School,Orleans,42,32,0,74
+2014-15,PS120,Grafton Elementary School,Windham,78,11,0,89
+2015-16,PS120,Grafton Elementary School,Windham,81,10,0,91
+2016-17,PS120,Grafton Elementary School,Windham,75,16,0,91
+2017-18,PS120,Grafton Elementary School,Windham,60,14,0,74
+2018-19,PS120,Grafton Elementary School,Windham,46,13,0,59
+2019-20,PS120,Grafton Elementary School,Windham,39,9,0,48
+2020-21,PS120,Grafton Elementary School,Windham,39,8,0,47
+2021-22,PS120,Grafton Elementary School,Windham,43,4,0,47
+2022-23,PS120,Grafton Elementary School,Windham,28,9,0,37
+2023-24,PS120,Grafton Elementary School,Windham,29,3,0,32
+2024-25,PS120,Grafton Elementary School,Windham,26,6,0,32
+2014-15,PS122,Grand Isle School,Grand Isle,119,65,0,184
+2015-16,PS122,Grand Isle School,Grand Isle,108,62,0,170
+2016-17,PS122,Grand Isle School,Grand Isle,111,70,0,181
+2017-18,PS122,Grand Isle School,Grand Isle,110,56,0,166
+2018-19,PS122,Grand Isle School,Grand Isle,108,42,0,150
+2019-20,PS122,Grand Isle School,Grand Isle,112,13,0,125
+2020-21,PS122,Grand Isle School,Grand Isle,101,24,0,125
+2021-22,PS122,Grand Isle School,Grand Isle,116,25,0,141
+2022-23,PS122,Grand Isle School,Grand Isle,122,18,0,140
+2023-24,PS122,Grand Isle School,Grand Isle,126,18,0,144
+2024-25,PS122,Grand Isle School,Grand Isle,112,22,0,134
+2014-15,PS126,Lakeview Union School,Orleans,66,9,0,75
+2015-16,PS126,Lakeview Union School,Orleans,59,13,0,72
+2016-17,PS126,Lakeview Union School,Orleans,58,17,0,75
+2017-18,PS126,Lakeview Union School,Orleans,52,12,0,64
+2018-19,PS126,Lakeview Union School,Orleans,47,7,0,54
+2019-20,PS126,Lakeview Union School,Orleans,34,12,0,46
+2020-21,PS126,Lakeview Union School,Orleans,41,10,0,51
+2021-22,PS126,Lakeview Union School,Orleans,44,8,0,52
+2022-23,PS126,Lakeview Union School,Orleans,35,8,0,43
+2023-24,PS126,Lakeview Union School,Orleans,20,8,0,28
+2024-25,PS126,Lakeview Union School,Orleans,19,0,0,19
+2014-15,PS128,Guilford Central School,Windham,100,20,0,120
+2015-16,PS128,Guilford Central School,Windham,90,21,0,111
+2016-17,PS128,Guilford Central School,Windham,82,12,0,94
+2017-18,PS128,Guilford Central School,Windham,86,14,0,100
+2018-19,PS128,Guilford Central School,Windham,89,15,0,104
+2019-20,PS128,Guilford Central School,Windham,88,13,0,101
+2020-21,PS128,Guilford Central School,Windham,92,19,0,111
+2021-22,PS128,Guilford Central School,Windham,104,14,0,118
+2022-23,PS128,Guilford Central School,Windham,94,17,0,111
+2023-24,PS128,Guilford Central School,Windham,98,11,0,109
+2024-25,PS128,Guilford Central School,Windham,107,14,0,121
+2014-15,PS129,Halifax West School,Windham,34,13,0,47
+2015-16,PS129,Halifax West School,Windham,31,13,0,44
+2016-17,PS129,Halifax West School,Windham,38,14,0,52
+2017-18,PS129,Halifax West School,Windham,42,16,0,58
+2018-19,PS129,Halifax West School,Windham,47,19,0,66
+2019-20,PS129,Halifax West School,Windham,44,32,0,76
+2020-21,PS129,Halifax West School,Windham,47,21,0,68
+2021-22,PS129,Halifax West School,Windham,43,21,0,64
+2022-23,PS129,Halifax West School,Windham,48,16,0,64
+2023-24,PS129,Halifax West School,Windham,51,20,0,71
+2024-25,PS129,Halifax West School,Windham,41,25,1,67
+2014-15,PS141,Hiawatha Elementary School,Chittenden,227,0,0,227
+2015-16,PS141,Hiawatha Elementary School,Chittenden,214,0,0,214
+2016-17,PS141,Hiawatha Elementary School,Chittenden,198,0,0,198
+2017-18,PS141,Hiawatha Elementary School,Chittenden,194,0,0,194
+2018-19,PS141,Hiawatha Elementary School,Chittenden,190,0,0,190
+2019-20,PS141,Hiawatha Elementary School,Chittenden,190,0,0,190
+2020-21,PS141,Hiawatha Elementary School,Chittenden,197,0,0,197
+2021-22,PS141,Hiawatha Elementary School,Chittenden,198,0,0,198
+2022-23,PS141,Hiawatha Elementary School,Chittenden,204,0,0,204
+2023-24,PS141,Hiawatha Elementary School,Chittenden,189,0,0,189
+2024-25,PS141,Hiawatha Elementary School,Chittenden,185,0,0,185
+2014-15,PS144,Holland Elementary School,Orleans,33,12,0,45
+2015-16,PS144,Holland Elementary School,Orleans,25,5,0,30
+2016-17,PS144,Holland Elementary School,Orleans,30,4,0,34
+2017-18,PS144,Holland Elementary School,Orleans,27,5,0,32
+2018-19,PS144,Holland Elementary School,Orleans,24,6,0,30
+2014-15,PS147,Irasburg Village School,Orleans,88,36,0,124
+2015-16,PS147,Irasburg Village School,Orleans,91,39,0,130
+2016-17,PS147,Irasburg Village School,Orleans,76,37,0,113
+2017-18,PS147,Irasburg Village School,Orleans,76,41,0,117
+2018-19,PS147,Irasburg Village School,Orleans,77,45,0,122
+2019-20,PS147,Irasburg Village School,Orleans,89,48,0,137
+2020-21,PS147,Irasburg Village School,Orleans,78,43,0,121
+2021-22,PS147,Irasburg Village School,Orleans,74,47,0,121
+2022-23,PS147,Irasburg Village School,Orleans,81,35,0,116
+2023-24,PS147,Irasburg Village School,Orleans,60,9,0,69
+2024-25,PS147,Irasburg Village School,Orleans,66,7,0,73
+2014-15,PS148,Isle La Motte Elementary School,Grand Isle,19,1,0,20
+2015-16,PS148,Isle La Motte Elementary School,Grand Isle,26,1,0,27
+2016-17,PS148,Isle La Motte Elementary School,Grand Isle,24,4,0,28
+2017-18,PS148,Isle La Motte Elementary School,Grand Isle,22,5,0,27
+2018-19,PS148,Isle La Motte Elementary School,Grand Isle,21,6,0,27
+2019-20,PS148,Isle La Motte Elementary School,Grand Isle,14,6,0,20
+2014-15,PS149,Jamaica Village School,Windham,46,10,0,56
+2015-16,PS149,Jamaica Village School,Windham,49,7,0,56
+2016-17,PS149,Jamaica Village School,Windham,42,5,0,47
+2017-18,PS149,Jamaica Village School,Windham,43,6,0,49
+2018-19,PS149,Jamaica Village School,Windham,44,8,0,52
+2019-20,PS149,Jamaica Village School,Windham,30,0,0,30
+2020-21,PS149,Jamaica Village School,Windham,21,0,0,21
+2021-22,PS149,Jamaica Village School,Windham,21,0,0,21
+2022-23,PS149,Jamaica Village School,Windham,20,0,0,20
+2023-24,PS149,Jamaica Village School,Windham,15,0,0,15
+2014-15,PS156,Elmore School,Lamoille,20,0,0,20
+2015-16,PS156,Elmore School,Lamoille,22,0,0,22
+2016-17,PS156,Elmore School,Lamoille,17,0,0,17
+2017-18,PS156,Elmore School,Lamoille,15,0,0,15
+2018-19,PS156,Elmore School,Lamoille,13,0,0,13
+2019-20,PS156,Elmore School,Lamoille,17,0,0,17
+2020-21,PS156,Elmore School,Lamoille,16,0,0,16
+2021-22,PS156,Elmore School,Lamoille,18,0,0,18
+2022-23,PS156,Elmore School,Lamoille,17,0,0,17
+2023-24,PS156,Elmore School,Lamoille,12,0,0,12
+2024-25,PS156,Elmore School,Lamoille,15,0,0,15
+2014-15,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,166,0,0,166
+2015-16,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,189,0,0,189
+2016-17,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,174,0,0,174
+2017-18,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,172,0,0,172
+2018-19,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,171,0,0,171
+2019-20,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,178,0,0,178
+2020-21,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,162,0,0,162
+2021-22,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,172,0,0,172
+2022-23,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,175,0,0,175
+2023-24,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,185,0,0,185
+2024-25,PS159,Sustainability Academy at Lawrence Barnes,Chittenden,198,0,0,198
+2014-15,PS162,Lincoln Community School,Addison,109,10,0,119
+2015-16,PS162,Lincoln Community School,Addison,97,19,0,116
+2016-17,PS162,Lincoln Community School,Addison,99,19,0,118
+2017-18,PS162,Lincoln Community School,Addison,100,17,0,117
+2018-19,PS162,Lincoln Community School,Addison,101,15,0,116
+2019-20,PS162,Lincoln Community School,Addison,85,20,0,105
+2020-21,PS162,Lincoln Community School,Addison,68,16,0,84
+2021-22,PS162,Lincoln Community School,Addison,58,19,0,77
+2022-23,PS162,Lincoln Community School,Addison,57,13,0,70
+2023-24,PS162,Lincoln Community School,Addison,61,11,0,72
+2024-25,PS162,Lincoln Community School,Addison,68,13,0,81
+2014-15,PS165,Lothrop School,Rutland,180,17,0,197
+2015-16,PS165,Lothrop School,Rutland,172,31,0,203
+2016-17,PS165,Lothrop School,Rutland,165,31,0,196
+2017-18,PS165,Lothrop School,Rutland,158,27,0,185
+2018-19,PS165,Lothrop School,Rutland,150,23,0,173
+2019-20,PS165,Lothrop School,Rutland,147,29,0,176
+2020-21,PS165,Lothrop School,Rutland,143,29,0,172
+2021-22,PS165,Lothrop School,Rutland,138,26,0,164
+2022-23,PS165,Lothrop School,Rutland,141,18,0,159
+2023-24,PS165,Lothrop School,Rutland,149,22,0,171
+2024-25,PS165,Lothrop School,Rutland,141,24,0,165
+2014-15,PS166,Lowell Graded School,Orleans,65,36,0,101
+2015-16,PS166,Lowell Graded School,Orleans,61,40,0,101
+2016-17,PS166,Lowell Graded School,Orleans,59,33,0,92
+2017-18,PS166,Lowell Graded School,Orleans,57,36,0,93
+2018-19,PS166,Lowell Graded School,Orleans,55,38,0,93
+2019-20,PS166,Lowell Graded School,Orleans,51,30,0,81
+2020-21,PS166,Lowell Graded School,Orleans,53,29,0,82
+2021-22,PS166,Lowell Graded School,Orleans,59,19,0,78
+2022-23,PS166,Lowell Graded School,Orleans,55,22,0,77
+2023-24,PS166,Lowell Graded School,Orleans,51,21,0,72
+2024-25,PS166,Lowell Graded School,Orleans,41,27,0,68
+2014-15,PS167,Ludlow Elementary School,Windsor,83,13,0,96
+2015-16,PS167,Ludlow Elementary School,Windsor,79,13,0,92
+2016-17,PS167,Ludlow Elementary School,Windsor,83,12,0,95
+2017-18,PS167,Ludlow Elementary School,Windsor,114,14,0,128
+2018-19,PS167,Ludlow Elementary School,Windsor,145,16,0,161
+2019-20,PS167,Ludlow Elementary School,Windsor,72,16,0,88
+2020-21,PS167,Ludlow Elementary School,Windsor,68,13,0,81
+2021-22,PS167,Ludlow Elementary School,Windsor,65,13,0,78
+2022-23,PS167,Ludlow Elementary School,Windsor,59,12,0,71
+2023-24,PS167,Ludlow Elementary School,Windsor,53,16,0,69
+2024-25,PS167,Ludlow Elementary School,Windsor,57,7,0,64
+2014-15,PS168,Lunenburg & Gilman Schools,Essex,76,26,0,102
+2015-16,PS168,Lunenburg & Gilman Schools,Essex,82,31,0,113
+2016-17,PS168,Lunenburg & Gilman Schools,Essex,83,36,0,119
+2017-18,PS168,Lunenburg & Gilman Schools,Essex,88,38,0,126
+2018-19,PS168,Lunenburg & Gilman Schools,Essex,93,39,0,132
+2019-20,PS168,Lunenburg & Gilman Schools,Essex,86,40,0,126
+2020-21,PS168,Lunenburg & Gilman Schools,Essex,78,44,0,122
+2021-22,PS168,Lunenburg & Gilman Schools,Essex,63,0,0,63
+2022-23,PS168,Lunenburg & Gilman Schools,Essex,51,0,0,51
+2023-24,PS168,Lunenburg & Gilman Schools,Essex,58,0,0,58
+2024-25,PS168,Lunenburg & Gilman Schools,Essex,53,0,0,53
+2014-15,PS177,Marlboro Elementary School,Windham,46,31,0,77
+2015-16,PS177,Marlboro Elementary School,Windham,48,32,0,80
+2016-17,PS177,Marlboro Elementary School,Windham,53,27,0,80
+2017-18,PS177,Marlboro Elementary School,Windham,55,26,0,81
+2018-19,PS177,Marlboro Elementary School,Windham,57,25,0,82
+2019-20,PS177,Marlboro Elementary School,Windham,51,28,0,79
+2020-21,PS177,Marlboro Elementary School,Windham,56,25,0,81
+2021-22,PS177,Marlboro Elementary School,Windham,62,28,0,90
+2022-23,PS177,Marlboro Elementary School,Windham,51,24,0,75
+2023-24,PS177,Marlboro Elementary School,Windham,48,24,0,72
+2024-25,PS177,Marlboro Elementary School,Windham,45,24,0,69
+2014-15,PS182,Middletown Springs Elementary School,Rutland,51,11,0,62
+2015-16,PS182,Middletown Springs Elementary School,Rutland,54,7,0,61
+2016-17,PS182,Middletown Springs Elementary School,Rutland,51,11,0,62
+2017-18,PS182,Middletown Springs Elementary School,Rutland,48,9,0,57
+2018-19,PS182,Middletown Springs Elementary School,Rutland,45,7,0,52
+2019-20,PS182,Middletown Springs Elementary School,Rutland,37,10,0,47
+2020-21,PS182,Middletown Springs Elementary School,Rutland,38,6,0,44
+2021-22,PS182,Middletown Springs Elementary School,Rutland,47,8,0,55
+2022-23,PS182,Middletown Springs Elementary School,Rutland,55,10,0,65
+2023-24,PS182,Middletown Springs Elementary School,Rutland,49,6,0,55
+2024-25,PS182,Middletown Springs Elementary School,Rutland,43,3,0,46
+2014-15,PS184,Millers Run School,Caledonia,65,36,0,101
+2015-16,PS184,Millers Run School,Caledonia,54,36,0,90
+2016-17,PS184,Millers Run School,Caledonia,66,34,0,100
+2017-18,PS184,Millers Run School,Caledonia,68,34,0,102
+2018-19,PS184,Millers Run School,Caledonia,70,34,0,104
+2019-20,PS184,Millers Run School,Caledonia,68,30,0,98
+2020-21,PS184,Millers Run School,Caledonia,61,34,0,95
+2021-22,PS184,Millers Run School,Caledonia,82,26,0,108
+2022-23,PS184,Millers Run School,Caledonia,81,37,0,118
+2023-24,PS184,Millers Run School,Caledonia,90,44,0,134
+2024-25,PS184,Millers Run School,Caledonia,79,45,0,124
+2014-15,PS189,Monkton Central School,Addison,139,17,0,156
+2015-16,PS189,Monkton Central School,Addison,128,22,0,150
+2016-17,PS189,Monkton Central School,Addison,126,26,0,152
+2017-18,PS189,Monkton Central School,Addison,126,23,0,149
+2018-19,PS189,Monkton Central School,Addison,127,20,0,147
+2019-20,PS189,Monkton Central School,Addison,109,22,0,131
+2020-21,PS189,Monkton Central School,Addison,97,24,0,121
+2021-22,PS189,Monkton Central School,Addison,112,14,0,126
+2022-23,PS189,Monkton Central School,Addison,102,23,0,125
+2023-24,PS189,Monkton Central School,Addison,118,13,0,131
+2024-25,PS189,Monkton Central School,Addison,115,15,0,130
+2014-15,PS190,Montgomery Elementary School,Franklin,83,35,0,118
+2015-16,PS190,Montgomery Elementary School,Franklin,88,39,0,127
+2016-17,PS190,Montgomery Elementary School,Franklin,88,33,0,121
+2017-18,PS190,Montgomery Elementary School,Franklin,84,35,0,119
+2018-19,PS190,Montgomery Elementary School,Franklin,80,37,0,117
+2019-20,PS190,Montgomery Elementary School,Franklin,86,39,0,125
+2020-21,PS190,Montgomery Elementary School,Franklin,69,41,0,110
+2021-22,PS190,Montgomery Elementary School,Franklin,76,43,0,119
+2022-23,PS190,Montgomery Elementary School,Franklin,84,44,0,128
+2023-24,PS190,Montgomery Elementary School,Franklin,84,39,0,123
+2024-25,PS190,Montgomery Elementary School,Franklin,89,51,0,140
+2014-15,PS192,Monument Elementary School,Bennington,132,0,0,132
+2015-16,PS192,Monument Elementary School,Bennington,131,0,0,131
+2016-17,PS192,Monument Elementary School,Bennington,126,0,0,126
+2017-18,PS192,Monument Elementary School,Bennington,132,0,0,132
+2018-19,PS192,Monument Elementary School,Bennington,139,0,0,139
+2019-20,PS192,Monument Elementary School,Bennington,130,0,0,130
+2020-21,PS192,Monument Elementary School,Bennington,128,0,0,128
+2021-22,PS192,Monument Elementary School,Bennington,119,0,0,119
+2022-23,PS192,Monument Elementary School,Bennington,110,0,0,110
+2023-24,PS192,Monument Elementary School,Bennington,122,0,0,122
+2024-25,PS192,Monument Elementary School,Bennington,108,0,0,108
+2014-15,PS193,Moretown Elementary School,Washington,86,12,0,98
+2015-16,PS193,Moretown Elementary School,Washington,88,16,0,104
+2016-17,PS193,Moretown Elementary School,Washington,87,14,0,101
+2017-18,PS193,Moretown Elementary School,Washington,90,14,0,104
+2018-19,PS193,Moretown Elementary School,Washington,93,15,0,108
+2019-20,PS193,Moretown Elementary School,Washington,106,17,0,123
+2020-21,PS193,Moretown Elementary School,Washington,92,13,0,105
+2021-22,PS193,Moretown Elementary School,Washington,104,13,0,117
+2022-23,PS193,Moretown Elementary School,Washington,105,16,0,121
+2023-24,PS193,Moretown Elementary School,Washington,107,14,0,121
+2024-25,PS193,Moretown Elementary School,Washington,101,18,0,119
+2014-15,PS198,Mt. Holly School,Rutland,61,6,0,67
+2015-16,PS198,Mt. Holly School,Rutland,67,8,0,75
+2016-17,PS198,Mt. Holly School,Rutland,68,13,0,81
+2017-18,PS198,Mt. Holly School,Rutland,110,11,0,121
+2018-19,PS198,Mt. Holly School,Rutland,152,9,0,161
+2019-20,PS198,Mt. Holly School,Rutland,78,12,0,90
+2020-21,PS198,Mt. Holly School,Rutland,68,9,0,77
+2021-22,PS198,Mt. Holly School,Rutland,90,10,0,100
+2022-23,PS198,Mt. Holly School,Rutland,77,12,0,89
+2023-24,PS198,Mt. Holly School,Rutland,82,12,0,94
+2024-25,PS198,Mt. Holly School,Rutland,66,23,0,89
+2014-15,PS201,Newark School,Caledonia,41,18,0,59
+2015-16,PS201,Newark School,Caledonia,42,25,0,67
+2016-17,PS201,Newark School,Caledonia,39,22,0,61
+2017-18,PS201,Newark School,Caledonia,39,20,0,59
+2018-19,PS201,Newark School,Caledonia,39,17,0,56
+2019-20,PS201,Newark School,Caledonia,47,18,0,65
+2020-21,PS201,Newark School,Caledonia,37,19,0,56
+2021-22,PS201,Newark School,Caledonia,47,30,0,77
+2022-23,PS201,Newark School,Caledonia,38,23,0,61
+2023-24,PS201,Newark School,Caledonia,37,24,0,61
+2024-25,PS201,Newark School,Caledonia,36,21,0,57
+2014-15,PS202,Newbury Elementary School,Orange,117,13,0,130
+2015-16,PS202,Newbury Elementary School,Orange,113,18,0,131
+2016-17,PS202,Newbury Elementary School,Orange,126,17,0,143
+2017-18,PS202,Newbury Elementary School,Orange,114,20,0,134
+2018-19,PS202,Newbury Elementary School,Orange,103,24,0,127
+2019-20,PS202,Newbury Elementary School,Orange,97,15,0,112
+2020-21,PS202,Newbury Elementary School,Orange,77,22,0,99
+2021-22,PS202,Newbury Elementary School,Orange,73,15,0,88
+2022-23,PS202,Newbury Elementary School,Orange,67,14,0,81
+2023-24,PS202,Newbury Elementary School,Orange,73,14,0,87
+2024-25,PS202,Newbury Elementary School,Orange,80,14,0,94
+2014-15,PS205,Newport Town School,Orleans,81,8,0,89
+2015-16,PS205,Newport Town School,Orleans,84,10,0,94
+2016-17,PS205,Newport Town School,Orleans,85,19,0,104
+2017-18,PS205,Newport Town School,Orleans,76,16,0,92
+2018-19,PS205,Newport Town School,Orleans,68,12,0,80
+2019-20,PS205,Newport Town School,Orleans,78,8,0,86
+2020-21,PS205,Newport Town School,Orleans,74,15,0,89
+2021-22,PS205,Newport Town School,Orleans,82,17,0,99
+2022-23,PS205,Newport Town School,Orleans,92,8,0,100
+2023-24,PS205,Newport Town School,Orleans,88,15,0,103
+2024-25,PS205,Newport Town School,Orleans,87,12,0,99
+2014-15,PS206,Newton School,Orange,76,40,0,116
+2015-16,PS206,Newton School,Orange,68,49,0,117
+2016-17,PS206,Newton School,Orange,66,47,0,113
+2017-18,PS206,Newton School,Orange,64,34,0,98
+2018-19,PS206,Newton School,Orange,61,22,0,83
+2019-20,PS206,Newton School,Orange,67,22,0,89
+2020-21,PS206,Newton School,Orange,66,20,0,86
+2021-22,PS206,Newton School,Orange,71,25,0,96
+2022-23,PS206,Newton School,Orange,77,30,0,107
+2023-24,PS206,Newton School,Orange,82,30,0,112
+2024-25,PS206,Newton School,Orange,67,32,0,99
+2014-15,PS209,North Hero School,Grand Isle,40,8,0,48
+2015-16,PS209,North Hero School,Grand Isle,43,10,0,53
+2016-17,PS209,North Hero School,Grand Isle,44,1,0,45
+2017-18,PS209,North Hero School,Grand Isle,44,4,0,48
+2018-19,PS209,North Hero School,Grand Isle,44,6,0,50
+2019-20,PS209,North Hero School,Grand Isle,50,7,0,57
+2020-21,PS209,North Hero School,Grand Isle,54,14,0,68
+2021-22,PS209,North Hero School,Grand Isle,48,11,0,59
+2022-23,PS209,North Hero School,Grand Isle,34,9,0,43
+2023-24,PS209,North Hero School,Grand Isle,31,8,0,39
+2024-25,PS209,North Hero School,Grand Isle,27,3,0,30
+2014-15,PS215,Orange Center School,Orange,78,24,0,102
+2015-16,PS215,Orange Center School,Orange,74,33,0,107
+2016-17,PS215,Orange Center School,Orange,70,27,0,97
+2017-18,PS215,Orange Center School,Orange,44,42,0,86
+2018-19,PS215,Orange Center School,Orange,19,57,0,76
+2019-20,PS215,Orange Center School,Orange,19,54,0,73
+2020-21,PS215,Orange Center School,Orange,19,55,0,74
+2021-22,PS215,Orange Center School,Orange,25,59,0,84
+2022-23,PS215,Orange Center School,Orange,19,57,0,76
+2023-24,PS215,Orange Center School,Orange,16,63,0,79
+2024-25,PS215,Orange Center School,Orange,19,61,0,80
+2014-15,PS217,Orleans Elementary School,Orleans,79,27,0,106
+2015-16,PS217,Orleans Elementary School,Orleans,78,28,0,106
+2016-17,PS217,Orleans Elementary School,Orleans,67,29,0,96
+2017-18,PS217,Orleans Elementary School,Orleans,72,32,0,104
+2018-19,PS217,Orleans Elementary School,Orleans,77,35,0,112
+2019-20,PS217,Orleans Elementary School,Orleans,72,38,0,110
+2020-21,PS217,Orleans Elementary School,Orleans,72,36,0,108
+2021-22,PS217,Orleans Elementary School,Orleans,66,38,0,104
+2022-23,PS217,Orleans Elementary School,Orleans,80,34,0,114
+2023-24,PS217,Orleans Elementary School,Orleans,62,44,0,106
+2024-25,PS217,Orleans Elementary School,Orleans,75,36,0,111
+2014-15,PS218,Orwell Village School,Addison,73,37,0,110
+2015-16,PS218,Orwell Village School,Addison,82,40,0,122
+2016-17,PS218,Orwell Village School,Addison,77,41,0,118
+2017-18,PS218,Orwell Village School,Addison,82,44,0,126
+2018-19,PS218,Orwell Village School,Addison,88,46,0,134
+2019-20,PS218,Orwell Village School,Addison,97,37,0,134
+2020-21,PS218,Orwell Village School,Addison,79,39,0,118
+2021-22,PS218,Orwell Village School,Addison,98,44,0,142
+2022-23,PS218,Orwell Village School,Addison,98,19,0,117
+2023-24,PS218,Orwell Village School,Addison,88,12,0,100
+2024-25,PS218,Orwell Village School,Addison,88,12,0,100
+2014-15,PS223,Peacham Elementary School,Caledonia,37,5,0,42
+2015-16,PS223,Peacham Elementary School,Caledonia,35,5,0,40
+2016-17,PS223,Peacham Elementary School,Caledonia,38,8,0,46
+2017-18,PS223,Peacham Elementary School,Caledonia,43,8,0,51
+2018-19,PS223,Peacham Elementary School,Caledonia,48,7,0,55
+2019-20,PS223,Peacham Elementary School,Caledonia,46,4,0,50
+2020-21,PS223,Peacham Elementary School,Caledonia,49,9,0,58
+2021-22,PS223,Peacham Elementary School,Caledonia,51,7,0,58
+2022-23,PS223,Peacham Elementary School,Caledonia,45,10,0,55
+2023-24,PS223,Peacham Elementary School,Caledonia,41,7,0,48
+2024-25,PS223,Peacham Elementary School,Caledonia,38,6,0,44
+2014-15,PS230,Poultney High School,Rutland,0,64,145,209
+2015-16,PS230,Poultney High School,Rutland,0,67,129,196
+2016-17,PS230,Poultney High School,Rutland,0,67,120,187
+2017-18,PS230,Poultney High School,Rutland,0,72,120,192
+2018-19,PS230,Poultney High School,Rutland,0,76,119,195
+2019-20,PS230,Poultney High School,Rutland,0,74,129,203
+2020-21,PS230,Poultney High School,Rutland,0,82,136,218
+2021-22,PS230,Poultney High School,Rutland,0,89,141,230
+2022-23,PS230,Poultney High School,Rutland,0,75,156,231
+2023-24,PS230,Poultney High School,Rutland,0,71,169,240
+2024-25,PS230,Poultney High School,Rutland,1,59,154,214
+2014-15,PS233,Proctor Junior/Senior High School,Rutland,0,44,90,134
+2015-16,PS233,Proctor Junior/Senior High School,Rutland,0,43,80,123
+2016-17,PS233,Proctor Junior/Senior High School,Rutland,0,39,82,121
+2017-18,PS233,Proctor Junior/Senior High School,Rutland,0,40,76,116
+2018-19,PS233,Proctor Junior/Senior High School,Rutland,0,40,71,111
+2019-20,PS233,Proctor Junior/Senior High School,Rutland,0,44,79,123
+2020-21,PS233,Proctor Junior/Senior High School,Rutland,0,37,90,127
+2021-22,PS233,Proctor Junior/Senior High School,Rutland,0,34,91,125
+2022-23,PS233,Proctor Junior/Senior High School,Rutland,0,40,85,125
+2023-24,PS233,Proctor Junior/Senior High School,Rutland,0,35,87,122
+2024-25,PS233,Proctor Junior/Senior High School,Rutland,0,40,77,117
+2014-15,PS234,Putney Central School,Windham,106,51,0,157
+2015-16,PS234,Putney Central School,Windham,96,58,0,154
+2016-17,PS234,Putney Central School,Windham,79,61,0,140
+2017-18,PS234,Putney Central School,Windham,100,52,0,152
+2018-19,PS234,Putney Central School,Windham,121,44,0,165
+2019-20,PS234,Putney Central School,Windham,121,56,0,177
+2020-21,PS234,Putney Central School,Windham,115,58,0,173
+2021-22,PS234,Putney Central School,Windham,113,55,0,168
+2022-23,PS234,Putney Central School,Windham,116,40,0,156
+2023-24,PS234,Putney Central School,Windham,111,56,0,167
+2024-25,PS234,Putney Central School,Windham,111,59,0,170
+2014-15,PS239,Reading Elementary School,Windsor,36,8,0,44
+2015-16,PS239,Reading Elementary School,Windsor,37,4,0,41
+2016-17,PS239,Reading Elementary School,Windsor,39,4,0,43
+2017-18,PS239,Reading Elementary School,Windsor,35,5,0,40
+2018-19,PS239,Reading Elementary School,Windsor,31,6,0,37
+2019-20,PS239,Reading Elementary School,Windsor,26,0,0,26
+2020-21,PS239,Reading Elementary School,Windsor,20,0,0,20
+2021-22,PS239,Reading Elementary School,Windsor,30,0,0,30
+2022-23,PS239,Reading Elementary School,Windsor,26,0,0,26
+2023-24,PS239,Reading Elementary School,Windsor,26,0,0,26
+2024-25,PS239,Reading Elementary School,Windsor,29,0,0,29
+2014-15,PS240,Readsboro Elementary School,Bennington,29,21,0,50
+2015-16,PS240,Readsboro Elementary School,Bennington,23,16,0,39
+2016-17,PS240,Readsboro Elementary School,Bennington,27,16,0,43
+2017-18,PS240,Readsboro Elementary School,Bennington,28,13,0,41
+2018-19,PS240,Readsboro Elementary School,Bennington,28,10,0,38
+2019-20,PS240,Readsboro Elementary School,Bennington,30,6,0,36
+2020-21,PS240,Readsboro Elementary School,Bennington,26,8,0,34
+2021-22,PS240,Readsboro Elementary School,Bennington,27,14,0,41
+2022-23,PS240,Readsboro Elementary School,Bennington,30,6,0,36
+2023-24,PS240,Readsboro Elementary School,Bennington,33,6,0,39
+2024-25,PS240,Readsboro Elementary School,Bennington,30,5,1,36
+2014-15,PS241,Richford Elementary School,Franklin,189,20,0,209
+2015-16,PS241,Richford Elementary School,Franklin,164,34,0,198
+2016-17,PS241,Richford Elementary School,Franklin,162,0,0,162
+2017-18,PS241,Richford Elementary School,Franklin,156,0,0,156
+2018-19,PS241,Richford Elementary School,Franklin,150,0,0,150
+2019-20,PS241,Richford Elementary School,Franklin,155,0,0,155
+2020-21,PS241,Richford Elementary School,Franklin,162,0,0,162
+2021-22,PS241,Richford Elementary School,Franklin,151,0,0,151
+2022-23,PS241,Richford Elementary School,Franklin,162,0,0,162
+2023-24,PS241,Richford Elementary School,Franklin,153,0,0,153
+2024-25,PS241,Richford Elementary School,Franklin,147,0,0,147
+2014-15,PS244,Ripton Elementary School,Addison,42,1,0,43
+2015-16,PS244,Ripton Elementary School,Addison,38,4,0,42
+2016-17,PS244,Ripton Elementary School,Addison,38,3,0,41
+2017-18,PS244,Ripton Elementary School,Addison,38,6,0,44
+2018-19,PS244,Ripton Elementary School,Addison,38,8,0,46
+2019-20,PS244,Ripton Elementary School,Addison,43,3,0,46
+2020-21,PS244,Ripton Elementary School,Addison,41,6,0,47
+2021-22,PS244,Ripton Elementary School,Addison,43,0,0,43
+2022-23,PS244,Ripton Elementary School,Addison,45,0,0,45
+2023-24,PS244,Ripton Elementary School,Addison,37,0,0,37
+2024-25,PS244,Ripton Elementary School,Addison,39,0,0,39
+2014-15,PS246,Robinson School,Addison,147,22,0,169
+2015-16,PS246,Robinson School,Addison,129,25,0,154
+2016-17,PS246,Robinson School,Addison,125,30,0,155
+2017-18,PS246,Robinson School,Addison,118,28,0,146
+2018-19,PS246,Robinson School,Addison,110,26,0,136
+2019-20,PS246,Robinson School,Addison,107,21,0,128
+2020-21,PS246,Robinson School,Addison,99,21,0,120
+2021-22,PS246,Robinson School,Addison,99,17,0,116
+2022-23,PS246,Robinson School,Addison,87,20,0,107
+2023-24,PS246,Robinson School,Addison,76,22,0,98
+2024-25,PS246,Robinson School,Addison,76,19,0,95
+2014-15,PS247,Rochester School,Windsor,59,27,51,137
+2015-16,PS247,Rochester School,Windsor,66,25,37,128
+2016-17,PS247,Rochester School,Windsor,58,26,33,117
+2017-18,PS247,Rochester School,Windsor,61,15,16,92
+2018-19,PS247,Rochester School,Windsor,64,4,0,68
+2019-20,PS247,Rochester School,Windsor,63,8,0,71
+2020-21,PS247,Rochester School,Windsor,54,9,0,63
+2021-22,PS247,Rochester School,Windsor,66,11,0,77
+2022-23,PS247,Rochester School,Windsor,60,7,0,67
+2023-24,PS247,Rochester School,Windsor,62,13,0,75
+2024-25,PS247,Rochester School,Windsor,59,14,0,73
+2014-15,PS250,Roxbury Village School,Washington,33,4,0,37
+2015-16,PS250,Roxbury Village School,Washington,38,4,0,42
+2016-17,PS250,Roxbury Village School,Washington,33,7,0,40
+2017-18,PS250,Roxbury Village School,Washington,32,4,0,36
+2018-19,PS250,Roxbury Village School,Washington,32,0,0,32
+2019-20,PS250,Roxbury Village School,Washington,32,0,0,32
+2020-21,PS250,Roxbury Village School,Washington,25,0,0,25
+2021-22,PS250,Roxbury Village School,Washington,40,0,0,40
+2022-23,PS250,Roxbury Village School,Washington,39,0,0,39
+2023-24,PS250,Roxbury Village School,Washington,44,0,0,44
+2014-15,PS259,Salisbury Community School,Addison,75,7,0,82
+2015-16,PS259,Salisbury Community School,Addison,78,14,0,92
+2016-17,PS259,Salisbury Community School,Addison,75,13,0,88
+2017-18,PS259,Salisbury Community School,Addison,72,16,0,88
+2018-19,PS259,Salisbury Community School,Addison,69,20,0,89
+2019-20,PS259,Salisbury Community School,Addison,64,13,0,77
+2020-21,PS259,Salisbury Community School,Addison,65,15,0,80
+2021-22,PS259,Salisbury Community School,Addison,58,0,0,58
+2022-23,PS259,Salisbury Community School,Addison,65,0,0,65
+2023-24,PS259,Salisbury Community School,Addison,54,0,0,54
+2024-25,PS259,Salisbury Community School,Addison,62,0,0,62
+2014-15,PS260,Saxton River Elementary School,Windham,113,0,0,113
+2015-16,PS260,Saxton River Elementary School,Windham,103,0,0,103
+2016-17,PS260,Saxton River Elementary School,Windham,99,0,0,99
+2017-18,PS260,Saxton River Elementary School,Windham,95,0,0,95
+2018-19,PS260,Saxton River Elementary School,Windham,91,0,0,91
+2019-20,PS260,Saxton River Elementary School,Windham,83,0,0,83
+2020-21,PS260,Saxton River Elementary School,Windham,75,0,0,75
+2021-22,PS260,Saxton River Elementary School,Windham,74,0,0,74
+2022-23,PS260,Saxton River Elementary School,Windham,77,0,0,77
+2023-24,PS260,Saxton River Elementary School,Windham,78,0,0,78
+2024-25,PS260,Saxton River Elementary School,Windham,79,0,0,79
+2014-15,PS263,Sharon Elementary School,Windsor,103,17,0,120
+2015-16,PS263,Sharon Elementary School,Windsor,111,20,0,131
+2016-17,PS263,Sharon Elementary School,Windsor,100,20,0,120
+2017-18,PS263,Sharon Elementary School,Windsor,106,10,0,116
+2018-19,PS263,Sharon Elementary School,Windsor,112,1,0,113
+2019-20,PS263,Sharon Elementary School,Windsor,105,16,0,121
+2020-21,PS263,Sharon Elementary School,Windsor,107,18,0,125
+2021-22,PS263,Sharon Elementary School,Windsor,110,17,0,127
+2022-23,PS263,Sharon Elementary School,Windsor,115,23,0,138
+2023-24,PS263,Sharon Elementary School,Windsor,121,14,0,135
+2024-25,PS263,Sharon Elementary School,Windsor,100,25,0,125
+2014-15,PS267,Killington Elementary School,Rutland,80,11,0,91
+2015-16,PS267,Killington Elementary School,Rutland,72,18,0,90
+2016-17,PS267,Killington Elementary School,Rutland,69,12,0,81
+2017-18,PS267,Killington Elementary School,Rutland,72,11,0,83
+2018-19,PS267,Killington Elementary School,Rutland,74,10,0,84
+2019-20,PS267,Killington Elementary School,Rutland,82,17,0,99
+2020-21,PS267,Killington Elementary School,Rutland,82,22,0,104
+2021-22,PS267,Killington Elementary School,Rutland,83,17,0,100
+2022-23,PS267,Killington Elementary School,Rutland,77,9,0,86
+2023-24,PS267,Killington Elementary School,Rutland,79,11,0,90
+2024-25,PS267,Killington Elementary School,Rutland,81,13,0,94
+2014-15,PS268,Shoreham Elementary School,Addison,64,8,0,72
+2015-16,PS268,Shoreham Elementary School,Addison,59,12,0,71
+2016-17,PS268,Shoreham Elementary School,Addison,66,12,0,78
+2017-18,PS268,Shoreham Elementary School,Addison,68,10,0,78
+2018-19,PS268,Shoreham Elementary School,Addison,71,9,0,80
+2019-20,PS268,Shoreham Elementary School,Addison,82,10,0,92
+2020-21,PS268,Shoreham Elementary School,Addison,90,7,0,97
+2021-22,PS268,Shoreham Elementary School,Addison,85,0,0,85
+2022-23,PS268,Shoreham Elementary School,Addison,76,0,0,76
+2023-24,PS268,Shoreham Elementary School,Addison,74,0,0,74
+2024-25,PS268,Shoreham Elementary School,Addison,56,0,0,56
+2014-15,PS269,Shrewsbury Mountain School,Rutland,56,6,0,62
+2015-16,PS269,Shrewsbury Mountain School,Rutland,58,8,0,66
+2016-17,PS269,Shrewsbury Mountain School,Rutland,56,7,0,63
+2017-18,PS269,Shrewsbury Mountain School,Rutland,54,8,0,62
+2018-19,PS269,Shrewsbury Mountain School,Rutland,53,8,0,61
+2019-20,PS269,Shrewsbury Mountain School,Rutland,51,9,0,60
+2020-21,PS269,Shrewsbury Mountain School,Rutland,61,7,0,68
+2021-22,PS269,Shrewsbury Mountain School,Rutland,49,12,0,61
+2022-23,PS269,Shrewsbury Mountain School,Rutland,54,9,0,63
+2023-24,PS269,Shrewsbury Mountain School,Rutland,52,9,0,61
+2024-25,PS269,Shrewsbury Mountain School,Rutland,53,10,0,63
+2014-15,PS270,Smilie Memorial Elementary School,Chittenden,52,0,0,52
+2015-16,PS270,Smilie Memorial Elementary School,Chittenden,68,0,0,68
+2016-17,PS270,Smilie Memorial Elementary School,Chittenden,67,0,0,67
+2017-18,PS270,Smilie Memorial Elementary School,Chittenden,72,0,0,72
+2018-19,PS270,Smilie Memorial Elementary School,Chittenden,78,0,0,78
+2019-20,PS270,Smilie Memorial Elementary School,Chittenden,72,0,0,72
+2020-21,PS270,Smilie Memorial Elementary School,Chittenden,64,0,0,64
+2021-22,PS270,Smilie Memorial Elementary School,Chittenden,58,0,0,58
+2022-23,PS270,Smilie Memorial Elementary School,Chittenden,59,0,0,59
+2023-24,PS270,Smilie Memorial Elementary School,Chittenden,47,0,0,47
+2024-25,PS270,Smilie Memorial Elementary School,Chittenden,54,0,0,54
+2014-15,PS280,Union Street School,Windsor,256,0,0,256
+2015-16,PS280,Union Street School,Windsor,269,0,0,269
+2016-17,PS280,Union Street School,Windsor,286,0,0,286
+2017-18,PS280,Union Street School,Windsor,260,0,0,260
+2018-19,PS280,Union Street School,Windsor,233,0,0,233
+2019-20,PS280,Union Street School,Windsor,242,0,0,242
+2020-21,PS280,Union Street School,Windsor,235,0,0,235
+2021-22,PS280,Union Street School,Windsor,251,0,0,251
+2022-23,PS280,Union Street School,Windsor,250,0,0,250
+2023-24,PS280,Union Street School,Windsor,256,0,0,256
+2024-25,PS280,Union Street School,Windsor,244,0,0,244
+2014-15,PS284,Stamford Elementary School,Bennington,55,21,0,76
+2015-16,PS284,Stamford Elementary School,Bennington,54,20,0,74
+2016-17,PS284,Stamford Elementary School,Bennington,43,29,0,72
+2017-18,PS284,Stamford Elementary School,Bennington,44,30,0,74
+2018-19,PS284,Stamford Elementary School,Bennington,46,30,0,76
+2019-20,PS284,Stamford Elementary School,Bennington,42,19,0,61
+2020-21,PS284,Stamford Elementary School,Bennington,40,26,0,66
+2021-22,PS284,Stamford Elementary School,Bennington,44,20,0,64
+2022-23,PS284,Stamford Elementary School,Bennington,44,21,0,65
+2023-24,PS284,Stamford Elementary School,Bennington,48,18,0,66
+2024-25,PS284,Stamford Elementary School,Bennington,50,19,5,74
+2014-15,PS285,Stockbridge Central School,Windsor,42,10,0,52
+2015-16,PS285,Stockbridge Central School,Windsor,35,7,0,42
+2016-17,PS285,Stockbridge Central School,Windsor,35,6,0,41
+2017-18,PS285,Stockbridge Central School,Windsor,32,8,0,40
+2018-19,PS285,Stockbridge Central School,Windsor,29,10,0,39
+2019-20,PS285,Stockbridge Central School,Windsor,30,6,0,36
+2020-21,PS285,Stockbridge Central School,Windsor,27,4,0,31
+2021-22,PS285,Stockbridge Central School,Windsor,26,5,0,31
+2022-23,PS285,Stockbridge Central School,Windsor,28,6,0,34
+2023-24,PS285,Stockbridge Central School,Windsor,24,4,0,28
+2024-25,PS285,Stockbridge Central School,Windsor,33,3,0,36
+2014-15,PS293,Sunderland Elementary School,Bennington,70,6,0,76
+2015-16,PS293,Sunderland Elementary School,Bennington,77,5,0,82
+2016-17,PS293,Sunderland Elementary School,Bennington,72,14,0,86
+2017-18,PS293,Sunderland Elementary School,Bennington,72,12,0,84
+2018-19,PS293,Sunderland Elementary School,Bennington,72,9,0,81
+2019-20,PS293,Sunderland Elementary School,Bennington,66,17,0,83
+2020-21,PS293,Sunderland Elementary School,Bennington,47,9,0,56
+2021-22,PS293,Sunderland Elementary School,Bennington,47,8,0,55
+2022-23,PS293,Sunderland Elementary School,Bennington,51,10,0,61
+2023-24,PS293,Sunderland Elementary School,Bennington,41,12,0,53
+2024-25,PS293,Sunderland Elementary School,Bennington,47,7,0,54
+2014-15,PS294,Sutton Village School,Caledonia,69,35,0,104
+2015-16,PS294,Sutton Village School,Caledonia,63,32,0,95
+2016-17,PS294,Sutton Village School,Caledonia,66,32,0,98
+2017-18,PS294,Sutton Village School,Caledonia,61,30,0,91
+2018-19,PS294,Sutton Village School,Caledonia,56,29,0,85
+2019-20,PS294,Sutton Village School,Caledonia,53,32,0,85
+2020-21,PS294,Sutton Village School,Caledonia,59,28,0,87
+2021-22,PS294,Sutton Village School,Caledonia,70,24,0,94
+2022-23,PS294,Sutton Village School,Caledonia,79,26,0,105
+2023-24,PS294,Sutton Village School,Caledonia,75,32,0,107
+2024-25,PS294,Sutton Village School,Caledonia,67,36,0,103
+2014-15,PS299,Thomas Fleming School,Chittenden,248,0,0,248
+2015-16,PS299,Thomas Fleming School,Chittenden,244,0,0,244
+2016-17,PS299,Thomas Fleming School,Chittenden,218,0,0,218
+2017-18,PS299,Thomas Fleming School,Chittenden,227,0,0,227
+2018-19,PS299,Thomas Fleming School,Chittenden,236,0,0,236
+2019-20,PS299,Thomas Fleming School,Chittenden,223,0,0,223
+2020-21,PS299,Thomas Fleming School,Chittenden,202,0,0,202
+2021-22,PS299,Thomas Fleming School,Chittenden,203,0,0,203
+2022-23,PS299,Thomas Fleming School,Chittenden,207,0,0,207
+2023-24,PS299,Thomas Fleming School,Chittenden,198,0,0,198
+2024-25,PS299,Thomas Fleming School,Chittenden,197,0,0,197
+2014-15,PS300,Tinmouth Elementary School,Rutland,30,3,0,33
+2015-16,PS300,Tinmouth Elementary School,Rutland,28,4,0,32
+2016-17,PS300,Tinmouth Elementary School,Rutland,34,6,0,40
+2017-18,PS300,Tinmouth Elementary School,Rutland,40,4,0,44
+2018-19,PS300,Tinmouth Elementary School,Rutland,45,3,0,48
+2019-20,PS300,Tinmouth Elementary School,Rutland,44,3,0,47
+2020-21,PS300,Tinmouth Elementary School,Rutland,36,1,0,37
+2021-22,PS300,Tinmouth Elementary School,Rutland,48,4,0,52
+2022-23,PS300,Tinmouth Elementary School,Rutland,47,10,0,57
+2023-24,PS300,Tinmouth Elementary School,Rutland,45,8,0,53
+2024-25,PS300,Tinmouth Elementary School,Rutland,47,7,0,54
+2014-15,PS301,Townshend Village School,Windham,59,11,0,70
+2015-16,PS301,Townshend Village School,Windham,53,12,0,65
+2016-17,PS301,Townshend Village School,Windham,52,8,0,60
+2017-18,PS301,Townshend Village School,Windham,54,10,0,64
+2018-19,PS301,Townshend Village School,Windham,57,11,0,68
+2019-20,PS301,Townshend Village School,Windham,82,0,0,82
+2020-21,PS301,Townshend Village School,Windham,74,0,0,74
+2021-22,PS301,Townshend Village School,Windham,68,0,0,68
+2022-23,PS301,Townshend Village School,Windham,64,0,0,64
+2023-24,PS301,Townshend Village School,Windham,70,0,0,70
+2024-25,PS301,Townshend Village School,Windham,87,0,0,87
+2014-15,PS302,Troy School,Orleans,114,50,0,164
+2015-16,PS302,Troy School,Orleans,112,49,0,161
+2016-17,PS302,Troy School,Orleans,113,54,0,167
+2017-18,PS302,Troy School,Orleans,106,56,0,162
+2018-19,PS302,Troy School,Orleans,99,59,0,158
+2019-20,PS302,Troy School,Orleans,105,58,0,163
+2020-21,PS302,Troy School,Orleans,124,53,0,177
+2021-22,PS302,Troy School,Orleans,109,52,0,161
+2022-23,PS302,Troy School,Orleans,114,47,0,161
+2023-24,PS302,Troy School,Orleans,120,48,0,168
+2024-25,PS302,Troy School,Orleans,115,52,0,167
+2014-15,PS303,First Branch Elementary School,Orange,72,31,0,103
+2015-16,PS303,First Branch Elementary School,Orange,78,33,0,111
+2016-17,PS303,First Branch Elementary School,Orange,74,40,0,114
+2017-18,PS303,First Branch Elementary School,Orange,68,38,0,106
+2018-19,PS303,First Branch Elementary School,Orange,63,37,0,100
+2019-20,PS303,First Branch Elementary School,Orange,65,34,0,99
+2020-21,PS303,First Branch Elementary School,Orange,70,33,0,103
+2021-22,PS303,First Branch Elementary School,Orange,81,30,0,111
+2022-23,PS303,First Branch Elementary School,Orange,127,0,0,127
+2023-24,PS303,First Branch Elementary School,Orange,124,0,0,124
+2024-25,PS303,First Branch Elementary School,Orange,113,0,0,113
+2014-15,PS306,Underhill Central School,Chittenden,118,0,0,118
+2015-16,PS306,Underhill Central School,Chittenden,103,0,0,103
+2016-17,PS306,Underhill Central School,Chittenden,103,0,0,103
+2017-18,PS306,Underhill Central School,Chittenden,100,0,0,100
+2018-19,PS306,Underhill Central School,Chittenden,97,0,0,97
+2019-20,PS306,Underhill Central School,Chittenden,139,0,0,139
+2020-21,PS306,Underhill Central School,Chittenden,132,0,0,132
+2021-22,PS306,Underhill Central School,Chittenden,147,0,0,147
+2022-23,PS306,Underhill Central School,Chittenden,151,0,0,151
+2023-24,PS306,Underhill Central School,Chittenden,140,0,0,140
+2024-25,PS306,Underhill Central School,Chittenden,138,0,0,138
+2014-15,PS307,Underhill ID Elementary School,Chittenden,98,0,0,98
+2015-16,PS307,Underhill ID Elementary School,Chittenden,91,0,0,91
+2016-17,PS307,Underhill ID Elementary School,Chittenden,96,0,0,96
+2017-18,PS307,Underhill ID Elementary School,Chittenden,93,0,0,93
+2018-19,PS307,Underhill ID Elementary School,Chittenden,90,0,0,90
+2014-15,PS313,Vernon Elementary School,Windham,132,25,0,157
+2015-16,PS313,Vernon Elementary School,Windham,140,19,0,159
+2016-17,PS313,Vernon Elementary School,Windham,143,23,0,166
+2017-18,PS313,Vernon Elementary School,Windham,136,25,0,161
+2018-19,PS313,Vernon Elementary School,Windham,128,27,0,155
+2019-20,PS313,Vernon Elementary School,Windham,127,24,0,151
+2020-21,PS313,Vernon Elementary School,Windham,124,18,0,142
+2021-22,PS313,Vernon Elementary School,Windham,137,20,0,157
+2022-23,PS313,Vernon Elementary School,Windham,137,26,0,163
+2023-24,PS313,Vernon Elementary School,Windham,129,17,0,146
+2024-25,PS313,Vernon Elementary School,Windham,126,18,0,144
+2014-15,PS315,Waitsfield Elementary School,Washington,103,24,0,127
+2015-16,PS315,Waitsfield Elementary School,Washington,93,18,0,111
+2016-17,PS315,Waitsfield Elementary School,Washington,89,22,0,111
+2017-18,PS315,Waitsfield Elementary School,Washington,94,20,0,114
+2018-19,PS315,Waitsfield Elementary School,Washington,99,19,0,118
+2019-20,PS315,Waitsfield Elementary School,Washington,99,19,0,118
+2020-21,PS315,Waitsfield Elementary School,Washington,98,24,0,122
+2021-22,PS315,Waitsfield Elementary School,Washington,113,15,0,128
+2022-23,PS315,Waitsfield Elementary School,Washington,114,24,0,138
+2023-24,PS315,Waitsfield Elementary School,Washington,117,17,0,134
+2024-25,PS315,Waitsfield Elementary School,Washington,111,15,0,126
+2014-15,PS316,Walden School,Caledonia,51,31,0,82
+2015-16,PS316,Walden School,Caledonia,55,31,0,86
+2016-17,PS316,Walden School,Caledonia,58,31,0,89
+2017-18,PS316,Walden School,Caledonia,51,26,0,77
+2018-19,PS316,Walden School,Caledonia,44,22,0,66
+2019-20,PS316,Walden School,Caledonia,46,20,0,66
+2020-21,PS316,Walden School,Caledonia,44,19,0,63
+2021-22,PS316,Walden School,Caledonia,44,21,0,65
+2022-23,PS316,Walden School,Caledonia,39,26,0,65
+2023-24,PS316,Walden School,Caledonia,40,23,0,63
+2024-25,PS316,Walden School,Caledonia,37,21,1,59
+2014-15,PS317,Wallingford Village School,Rutland,106,16,0,122
+2015-16,PS317,Wallingford Village School,Rutland,108,15,0,123
+2016-17,PS317,Wallingford Village School,Rutland,113,17,0,130
+2017-18,PS317,Wallingford Village School,Rutland,110,20,0,130
+2018-19,PS317,Wallingford Village School,Rutland,108,22,0,130
+2019-20,PS317,Wallingford Village School,Rutland,110,16,0,126
+2020-21,PS317,Wallingford Village School,Rutland,88,20,0,108
+2021-22,PS317,Wallingford Village School,Rutland,92,17,0,109
+2022-23,PS317,Wallingford Village School,Rutland,86,15,0,101
+2023-24,PS317,Wallingford Village School,Rutland,85,11,0,96
+2024-25,PS317,Wallingford Village School,Rutland,89,10,0,99
+2014-15,PS319,Wardsboro Central School,Windham,48,3,0,51
+2015-16,PS319,Wardsboro Central School,Windham,47,7,0,54
+2016-17,PS319,Wardsboro Central School,Windham,43,5,0,48
+2017-18,PS319,Wardsboro Central School,Windham,40,5,0,45
+2018-19,PS319,Wardsboro Central School,Windham,37,5,0,42
+2019-20,PS319,Wardsboro Central School,Windham,31,4,0,35
+2020-21,PS319,Wardsboro Central School,Windham,27,7,0,34
+2021-22,PS319,Wardsboro Central School,Windham,34,3,0,37
+2022-23,PS319,Wardsboro Central School,Windham,39,4,0,43
+2023-24,PS319,Wardsboro Central School,Windham,36,4,0,40
+2024-25,PS319,Wardsboro Central School,Windham,35,7,0,42
+2014-15,PS320,Warren Elementary School,Washington,125,20,0,145
+2015-16,PS320,Warren Elementary School,Washington,122,26,0,148
+2016-17,PS320,Warren Elementary School,Washington,119,20,0,139
+2017-18,PS320,Warren Elementary School,Washington,113,20,0,133
+2018-19,PS320,Warren Elementary School,Washington,107,20,0,127
+2019-20,PS320,Warren Elementary School,Washington,110,16,0,126
+2020-21,PS320,Warren Elementary School,Washington,84,13,0,97
+2021-22,PS320,Warren Elementary School,Washington,91,14,0,105
+2022-23,PS320,Warren Elementary School,Washington,94,21,0,115
+2023-24,PS320,Warren Elementary School,Washington,82,16,0,98
+2024-25,PS320,Warren Elementary School,Washington,85,21,0,106
+2014-15,PS322,Washington Village School,Orange,53,26,0,79
+2015-16,PS322,Washington Village School,Orange,50,30,0,80
+2016-17,PS322,Washington Village School,Orange,50,30,0,80
+2017-18,PS322,Washington Village School,Orange,70,15,0,85
+2018-19,PS322,Washington Village School,Orange,90,0,0,90
+2019-20,PS322,Washington Village School,Orange,85,0,0,85
+2020-21,PS322,Washington Village School,Orange,84,0,0,84
+2021-22,PS322,Washington Village School,Orange,88,0,0,88
+2022-23,PS322,Washington Village School,Orange,96,0,0,96
+2023-24,PS322,Washington Village School,Orange,115,0,0,115
+2024-25,PS322,Washington Village School,Orange,105,0,0,105
+2014-15,PS324,Waterford Elementary School,Caledonia,82,55,0,137
+2015-16,PS324,Waterford Elementary School,Caledonia,83,43,0,126
+2016-17,PS324,Waterford Elementary School,Caledonia,81,52,0,133
+2017-18,PS324,Waterford Elementary School,Caledonia,87,50,0,137
+2018-19,PS324,Waterford Elementary School,Caledonia,93,47,0,140
+2019-20,PS324,Waterford Elementary School,Caledonia,90,43,0,133
+2020-21,PS324,Waterford Elementary School,Caledonia,90,46,0,136
+2021-22,PS324,Waterford Elementary School,Caledonia,88,51,0,139
+2022-23,PS324,Waterford Elementary School,Caledonia,88,55,0,143
+2023-24,PS324,Waterford Elementary School,Caledonia,82,53,0,135
+2024-25,PS324,Waterford Elementary School,Caledonia,69,49,0,118
+2014-15,PS325,Waterville Elementary School,Lamoille,64,12,0,76
+2015-16,PS325,Waterville Elementary School,Lamoille,66,11,0,77
+2016-17,PS325,Waterville Elementary School,Lamoille,67,10,0,77
+2017-18,PS325,Waterville Elementary School,Lamoille,67,10,0,77
+2018-19,PS325,Waterville Elementary School,Lamoille,67,11,0,78
+2019-20,PS325,Waterville Elementary School,Lamoille,62,13,0,75
+2020-21,PS325,Waterville Elementary School,Lamoille,56,6,0,62
+2021-22,PS325,Waterville Elementary School,Lamoille,54,12,0,66
+2022-23,PS325,Waterville Elementary School,Lamoille,53,16,0,69
+2023-24,PS325,Waterville Elementary School,Lamoille,56,10,0,66
+2024-25,PS325,Waterville Elementary School,Lamoille,61,10,0,71
+2014-15,PS328,Wells Village School,Rutland,63,15,0,78
+2015-16,PS328,Wells Village School,Rutland,61,8,0,69
+2016-17,PS328,Wells Village School,Rutland,68,9,0,77
+2017-18,PS328,Wells Village School,Rutland,68,8,0,76
+2018-19,PS328,Wells Village School,Rutland,68,7,0,75
+2019-20,PS328,Wells Village School,Rutland,68,10,0,78
+2020-21,PS328,Wells Village School,Rutland,53,10,0,63
+2021-22,PS328,Wells Village School,Rutland,62,5,0,67
+2022-23,PS328,Wells Village School,Rutland,58,11,0,69
+2023-24,PS328,Wells Village School,Rutland,59,11,0,70
+2024-25,PS328,Wells Village School,Rutland,54,11,0,65
+2014-15,PS333,Westford Elementary School,Chittenden,104,65,0,169
+2015-16,PS333,Westford Elementary School,Chittenden,111,58,0,169
+2016-17,PS333,Westford Elementary School,Chittenden,112,52,0,164
+2017-18,PS333,Westford Elementary School,Chittenden,112,52,0,164
+2018-19,PS333,Westford Elementary School,Chittenden,112,52,0,164
+2019-20,PS333,Westford Elementary School,Chittenden,104,52,0,156
+2020-21,PS333,Westford Elementary School,Chittenden,109,54,0,163
+2021-22,PS333,Westford Elementary School,Chittenden,121,49,0,170
+2022-23,PS333,Westford Elementary School,Chittenden,115,54,0,169
+2023-24,PS333,Westford Elementary School,Chittenden,112,57,0,169
+2024-25,PS333,Westford Elementary School,Chittenden,114,60,0,174
+2014-15,PS336,Weybridge Elementary School,Addison,40,14,0,54
+2015-16,PS336,Weybridge Elementary School,Addison,40,5,0,45
+2016-17,PS336,Weybridge Elementary School,Addison,42,8,0,50
+2017-18,PS336,Weybridge Elementary School,Addison,45,8,0,53
+2018-19,PS336,Weybridge Elementary School,Addison,48,7,0,55
+2019-20,PS336,Weybridge Elementary School,Addison,43,9,0,52
+2020-21,PS336,Weybridge Elementary School,Addison,33,6,0,39
+2021-22,PS336,Weybridge Elementary School,Addison,40,0,0,40
+2022-23,PS336,Weybridge Elementary School,Addison,44,0,0,44
+2023-24,PS336,Weybridge Elementary School,Addison,48,0,0,48
+2024-25,PS336,Weybridge Elementary School,Addison,42,0,0,42
+2014-15,PS347,Windham Elementary School,Windham,19,0,0,19
+2015-16,PS347,Windham Elementary School,Windham,16,0,0,16
+2016-17,PS347,Windham Elementary School,Windham,11,3,0,14
+2017-18,PS347,Windham Elementary School,Windham,12,3,0,15
+2018-19,PS347,Windham Elementary School,Windham,13,3,0,16
+2019-20,PS347,Windham Elementary School,Windham,13,6,0,19
+2020-21,PS347,Windham Elementary School,Windham,14,2,0,16
+2021-22,PS347,Windham Elementary School,Windham,16,0,0,16
+2022-23,PS347,Windham Elementary School,Windham,19,0,0,19
+2023-24,PS347,Windham Elementary School,Windham,15,0,0,15
+2014-15,PS351,Winooski High School,Chittenden,0,0,212,212
+2015-16,PS351,Winooski High School,Chittenden,0,0,226,226
+2016-17,PS351,Winooski High School,Chittenden,0,0,231,231
+2017-18,PS351,Winooski High School,Chittenden,0,0,222,222
+2018-19,PS351,Winooski High School,Chittenden,0,0,213,213
+2019-20,PS351,Winooski High School,Chittenden,0,0,208,208
+2020-21,PS351,Winooski High School,Chittenden,0,0,201,201
+2021-22,PS351,Winooski High School,Chittenden,0,0,202,202
+2022-23,PS351,Winooski High School,Chittenden,0,0,217,217
+2023-24,PS351,Winooski High School,Chittenden,0,0,201,201
+2024-25,PS351,Winooski High School,Chittenden,0,0,184,184
+2014-15,PS352,Wolcott Elementary School,Lamoille,110,16,0,126
+2015-16,PS352,Wolcott Elementary School,Lamoille,109,19,0,128
+2016-17,PS352,Wolcott Elementary School,Lamoille,139,21,0,160
+2017-18,PS352,Wolcott Elementary School,Lamoille,118,24,0,142
+2018-19,PS352,Wolcott Elementary School,Lamoille,98,26,0,124
+2019-20,PS352,Wolcott Elementary School,Lamoille,88,19,0,107
+2020-21,PS352,Wolcott Elementary School,Lamoille,78,17,0,95
+2021-22,PS352,Wolcott Elementary School,Lamoille,93,17,0,110
+2022-23,PS352,Wolcott Elementary School,Lamoille,90,20,0,110
+2023-24,PS352,Wolcott Elementary School,Lamoille,80,13,0,93
+2024-25,PS352,Wolcott Elementary School,Lamoille,85,14,0,99
+2014-15,PS353,Woodbury Elementary School,Washington,38,5,0,43
+2015-16,PS353,Woodbury Elementary School,Washington,44,7,0,51
+2016-17,PS353,Woodbury Elementary School,Washington,52,7,0,59
+2017-18,PS353,Woodbury Elementary School,Washington,46,6,0,52
+2018-19,PS353,Woodbury Elementary School,Washington,40,6,0,46
+2019-20,PS353,Woodbury Elementary School,Washington,38,5,0,43
+2020-21,PS353,Woodbury Elementary School,Washington,44,5,0,49
+2021-22,PS353,Woodbury Elementary School,Washington,41,8,0,49
+2022-23,PS353,Woodbury Elementary School,Washington,46,8,0,54
+2023-24,PS353,Woodbury Elementary School,Washington,45,9,0,54
+2024-25,PS353,Woodbury Elementary School,Washington,43,5,0,48
+2014-15,PS354,Woodford Hollow School,Bennington,22,2,0,24
+2015-16,PS354,Woodford Hollow School,Bennington,21,3,0,24
+2016-17,PS354,Woodford Hollow School,Bennington,16,2,0,18
+2017-18,PS354,Woodford Hollow School,Bennington,16,2,0,18
+2018-19,PS354,Woodford Hollow School,Bennington,17,3,0,20
+2019-20,PS354,Woodford Hollow School,Bennington,17,3,0,20
+2020-21,PS354,Woodford Hollow School,Bennington,16,4,0,20
+2021-22,PS354,Woodford Hollow School,Bennington,16,2,0,18
+2022-23,PS354,Woodford Hollow School,Bennington,20,3,0,23
+2023-24,PS354,Woodford Hollow School,Bennington,19,5,0,24
+2024-25,PS354,Woodford Hollow School,Bennington,24,2,0,26
+2014-15,PS355,Woodstock Elementary School,Windsor,145,30,0,175
+2015-16,PS355,Woodstock Elementary School,Windsor,133,35,0,168
+2016-17,PS355,Woodstock Elementary School,Windsor,135,21,0,156
+2017-18,PS355,Woodstock Elementary School,Windsor,142,29,0,171
+2018-19,PS355,Woodstock Elementary School,Windsor,148,37,0,185
+2019-20,PS355,Woodstock Elementary School,Windsor,214,43,0,257
+2020-21,PS355,Woodstock Elementary School,Windsor,237,37,0,274
+2021-22,PS355,Woodstock Elementary School,Windsor,195,0,0,195
+2022-23,PS355,Woodstock Elementary School,Windsor,190,2,0,192
+2023-24,PS355,Woodstock Elementary School,Windsor,208,0,0,208
+2024-25,PS355,Woodstock Elementary School,Windsor,204,0,0,204
+2014-15,PS357,Doty Memorial School,Washington,54,9,0,63
+2015-16,PS357,Doty Memorial School,Washington,61,9,0,70
+2016-17,PS357,Doty Memorial School,Washington,58,9,0,67
+2017-18,PS357,Doty Memorial School,Washington,58,10,0,68
+2018-19,PS357,Doty Memorial School,Washington,57,12,0,69
+2019-20,PS357,Doty Memorial School,Washington,54,12,0,66
+2020-21,PS357,Doty Memorial School,Washington,49,10,0,59
+2021-22,PS357,Doty Memorial School,Washington,50,12,0,62
+2022-23,PS357,Doty Memorial School,Washington,54,6,0,60
+2023-24,PS357,Doty Memorial School,Washington,59,5,0,64
+2024-25,PS357,Doty Memorial School,Washington,51,12,0,63
+2014-15,PS364,North Country Union Junior High School,Orleans,0,269,0,269
+2015-16,PS364,North Country Union Junior High School,Orleans,0,280,0,280
+2016-17,PS364,North Country Union Junior High School,Orleans,0,259,0,259
+2017-18,PS364,North Country Union Junior High School,Orleans,0,257,0,257
+2018-19,PS364,North Country Union Junior High School,Orleans,0,255,0,255
+2019-20,PS364,North Country Union Junior High School,Orleans,0,265,0,265
+2020-21,PS364,North Country Union Junior High School,Orleans,0,238,0,238
+2021-22,PS364,North Country Union Junior High School,Orleans,0,234,0,234
+2022-23,PS364,North Country Union Junior High School,Orleans,0,266,0,266
+2023-24,PS364,North Country Union Junior High School,Orleans,0,240,0,240
+2024-25,PS364,North Country Union Junior High School,Orleans,0,235,0,235
+2014-15,PS374,Jay/Westfield Joint Elementary School,Orleans,63,19,0,82
+2015-16,PS374,Jay/Westfield Joint Elementary School,Orleans,60,19,0,79
+2016-17,PS374,Jay/Westfield Joint Elementary School,Orleans,58,9,0,67
+2017-18,PS374,Jay/Westfield Joint Elementary School,Orleans,58,8,0,66
+2018-19,PS374,Jay/Westfield Joint Elementary School,Orleans,57,8,0,65
+2019-20,PS374,Jay/Westfield Joint Elementary School,Orleans,62,13,0,75
+2020-21,PS374,Jay/Westfield Joint Elementary School,Orleans,58,7,0,65
+2021-22,PS374,Jay/Westfield Joint Elementary School,Orleans,60,9,0,69
+2022-23,PS374,Jay/Westfield Joint Elementary School,Orleans,60,11,0,71
+2023-24,PS374,Jay/Westfield Joint Elementary School,Orleans,58,13,0,71
+2024-25,PS374,Jay/Westfield Joint Elementary School,Orleans,57,3,0,60
+2014-15,PS392,Mettawee Community School,Rutland,140,32,0,172
+2015-16,PS392,Mettawee Community School,Rutland,140,18,0,158
+2016-17,PS392,Mettawee Community School,Rutland,145,22,0,167
+2017-18,PS392,Mettawee Community School,Rutland,139,24,0,163
+2018-19,PS392,Mettawee Community School,Rutland,133,25,0,158
+2019-20,PS392,Mettawee Community School,Rutland,130,18,0,148
+2020-21,PS392,Mettawee Community School,Rutland,108,25,0,133
+2021-22,PS392,Mettawee Community School,Rutland,96,17,0,113
+2022-23,PS392,Mettawee Community School,Rutland,98,15,0,113
+2023-24,PS392,Mettawee Community School,Rutland,87,23,0,110
+2024-25,PS392,Mettawee Community School,Rutland,83,17,0,100
+2014-15,PS393,Harwood Union Middle UHS,Washington,0,130,0,130
+2015-16,PS393,Harwood Union Middle UHS,Washington,0,140,0,140
+2016-17,PS393,Harwood Union Middle UHS,Washington,0,151,0,151
+2017-18,PS393,Harwood Union Middle UHS,Washington,0,142,0,142
+2018-19,PS393,Harwood Union Middle UHS,Washington,0,133,0,133
+2014-15,PS399,Westshire Elementary School,Orange,84,0,0,84
+2015-16,PS399,Westshire Elementary School,Orange,78,0,0,78
+2016-17,PS399,Westshire Elementary School,Orange,81,0,0,81
+2017-18,PS399,Westshire Elementary School,Orange,82,0,0,82
+2018-19,PS399,Westshire Elementary School,Orange,84,0,0,84
+2019-20,PS399,Westshire Elementary School,Orange,74,0,0,74
+2020-21,PS399,Westshire Elementary School,Orange,81,0,0,81
+2021-22,PS399,Westshire Elementary School,Orange,73,0,0,73
+2022-23,PS399,Westshire Elementary School,Orange,63,0,0,63
+2023-24,PS399,Westshire Elementary School,Orange,60,0,0,60
+2024-25,PS399,Westshire Elementary School,Orange,63,0,0,63
+2014-15,PS401,Winooski Middle School,Chittenden,0,154,0,154
+2015-16,PS401,Winooski Middle School,Chittenden,0,160,0,160
+2016-17,PS401,Winooski Middle School,Chittenden,0,168,0,168
+2017-18,PS401,Winooski Middle School,Chittenden,0,169,0,169
+2018-19,PS401,Winooski Middle School,Chittenden,0,170,0,170
+2019-20,PS401,Winooski Middle School,Chittenden,0,165,0,165
+2020-21,PS401,Winooski Middle School,Chittenden,0,156,0,156
+2021-22,PS401,Winooski Middle School,Chittenden,0,152,0,152
+2022-23,PS401,Winooski Middle School,Chittenden,0,143,0,143
+2023-24,PS401,Winooski Middle School,Chittenden,0,145,0,145
+2024-25,PS401,Winooski Middle School,Chittenden,0,146,0,146
+2014-15,PS404,Lamoille Union Middle School,Lamoille,0,239,0,239
+2015-16,PS404,Lamoille Union Middle School,Lamoille,0,222,0,222
+2016-17,PS404,Lamoille Union Middle School,Lamoille,0,251,0,251
+2017-18,PS404,Lamoille Union Middle School,Lamoille,0,256,0,256
+2018-19,PS404,Lamoille Union Middle School,Lamoille,0,261,0,261
+2019-20,PS404,Lamoille Union Middle School,Lamoille,0,274,0,274
+2020-21,PS404,Lamoille Union Middle School,Lamoille,0,284,0,284
+2021-22,PS404,Lamoille Union Middle School,Lamoille,0,272,0,272
+2022-23,PS404,Lamoille Union Middle School,Lamoille,0,260,0,260
+2023-24,PS404,Lamoille Union Middle School,Lamoille,0,248,0,248
+2024-25,PS404,Lamoille Union Middle School,Lamoille,0,229,0,229
+2014-15,PS408,Newbrook Elementary School,Windham,103,17,0,120
+2015-16,PS408,Newbrook Elementary School,Windham,102,26,0,128
+2016-17,PS408,Newbrook Elementary School,Windham,105,15,0,120
+2017-18,PS408,Newbrook Elementary School,Windham,103,17,0,120
+2018-19,PS408,Newbrook Elementary School,Windham,101,19,0,120
+2019-20,PS408,Newbrook Elementary School,Windham,96,0,0,96
+2020-21,PS408,Newbrook Elementary School,Windham,80,0,0,80
+2021-22,PS408,Newbrook Elementary School,Windham,82,0,0,82
+2022-23,PS408,Newbrook Elementary School,Windham,88,0,0,88
+2023-24,PS408,Newbrook Elementary School,Windham,73,0,0,73
+2024-25,PS408,Newbrook Elementary School,Windham,81,0,0,81
+2015-16,PS409,Prosper Valley School,Windsor,67,14,0,81
+2016-17,PS409,Prosper Valley School,Windsor,69,12,0,81
+2017-18,PS409,Prosper Valley School,Windsor,62,12,0,74
+2018-19,PS409,Prosper Valley School,Windsor,54,13,0,67
+2021-22,PS409,Prosper Valley School,Windsor,45,45,0,90
+2022-23,PS409,Prosper Valley School,Windsor,47,45,0,92
+2023-24,PS409,Prosper Valley School,Windsor,34,41,0,75
+2024-25,PS409,Prosper Valley School,Windsor,53,37,0,90
+2016-17,PS411,Twin Valley Middle High School,Windham,0,83,144,227
+2017-18,PS411,Twin Valley Middle High School,Windham,0,89,125,214
+2018-19,PS411,Twin Valley Middle High School,Windham,0,95,106,201
+2019-20,PS411,Twin Valley Middle High School,Windham,0,105,108,213
+2020-21,PS411,Twin Valley Middle High School,Windham,0,101,104,205
+2021-22,PS411,Twin Valley Middle High School,Windham,0,97,97,194
+2022-23,PS411,Twin Valley Middle High School,Windham,0,88,106,194
+2023-24,PS411,Twin Valley Middle High School,Windham,0,84,117,201
+2024-25,PS411,Twin Valley Middle High School,Windham,0,82,108,190

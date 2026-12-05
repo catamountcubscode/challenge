@@ -1,0 +1,43 @@
+{
+  "name": "Catamount Cubs Code",
+  "image": "mcr.microsoft.com/devcontainers/python:3-3.12-bookworm",
+  "hostRequirements": {
+    "cpus": 2
+  },
+  // Installing here (not in postCreateCommand) makes the editor wait until the
+  // packages are ready, so nobody runs the setup check on a half-built codespace.
+  "updateContentCommand": "pip install --user -r requirements.txt",
+  // Streamlit settings that work from any folder. Headless skips its first-run
+  // email prompt, and the CORS and XSRF settings let file uploads work through
+  // the Codespaces forwarded port.
+  "containerEnv": {
+    "STREAMLIT_SERVER_HEADLESS": "true",
+    "STREAMLIT_SERVER_ENABLE_CORS": "false",
+    "STREAMLIT_SERVER_ENABLE_XSRF_PROTECTION": "false",
+    "STREAMLIT_BROWSER_GATHER_USAGE_STATS": "false"
+  },
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": {
+      "label": "Streamlit app",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["README.md"]
+    },
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "workbench.startupEditor": "none",
+        "files.autoSave": "afterDelay"
+      }
+    }
+  }
+}
