@@ -5,7 +5,6 @@
 | Column | What it holds |
 |---|---|
 | `year` | Year the syrup was made |
-| `retail_price_usd_per_gallon` | Average retail price of a gallon, in dollars |
-| `all_sales_price_usd_per_gallon` | Average price per gallon across all sales (retail, wholesale and bulk), in dollars |
+| `price_usd_per_gallon` | Average retail price of a gallon, in dollars |
 
 Prices aren't adjusted for inflation. The USDA changed how it reports the retail price in 2022, so part of that year's jump comes from the change, not just the market.
