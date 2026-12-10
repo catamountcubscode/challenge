@@ -53,7 +53,7 @@ pip install --user seaborn
 
 Then `import` it in your code and rerun your app. Stop the app first with **Ctrl+C**, then start it again with `streamlit run`. To see everything installed, run `pip list`. Packages you install stay in your codespace for the rest of the event. If you add a package, credit it in your challenge folder's `README.md`.
 
-## Before 5:20 p.m.
+## Before 5:10 p.m.
 
 - Keep your app running, and be ready to show it to the professors.
 - Be ready to explain who your app helps, how it works, and how you checked your results.
